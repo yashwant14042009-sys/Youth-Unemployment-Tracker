@@ -1,0 +1,13 @@
+period,year,region,sector,youth_unemployment_rate,skill_mismatch_index,ai_assisted_placement_rate,avg_job_search_weeks,active_openings
+2021-Q1,2021,National,IT & Software,23.4,68.2,14.5,24.2,18400
+2021-Q3,2021,National,IT & Software,22.1,66.0,18.2,22.8,21500
+2022-Q1,2022,National,IT & Software,20.8,63.5,23.0,20.5,25900
+2022-Q3,2022,National,Data & Analytics,19.6,60.8,28.4,19.1,28300
+2023-Q1,2023,National,IT & Software,18.9,58.4,34.1,17.6,31200
+2023-Q3,2023,National,Cybersecurity,17.8,55.9,39.5,16.2,33800
+2024-Q1,2024,National,IT & Software,16.9,52.3,46.2,14.8,36500
+2024-Q3,2024,National,Data & Analytics,15.7,49.1,52.8,13.4,39800
+2025-Q1,2025,National,IT & Software,14.8,45.6,59.4,11.9,43200
+2025-Q3,2025,National,UI/UX & Digital,13.9,42.0,65.1,10.5,46100
+2026-Q1,2026,National,IT & Software,12.8,38.4,71.8,9.2,49800
+2026-Q3,2026,National,All Tech Roles,11.6,34.9,76.5,8.1,53400

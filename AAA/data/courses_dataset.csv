@@ -1,0 +1,13 @@
+course_id,skill,course_type,title,provider,level,duration,certification,rating,price_inr
+c1,Spring Boot,Free,Spring Boot for Beginners,freeCodeCamp,Beginner,4 weeks,Certificate on completion,4.7,0
+c2,Spring Boot,Paid,Spring Boot Microservices Pro,Udemy,Intermediate,8 weeks,Industry certificate,4.8,1299
+c3,REST APIs,Free,REST APIs with Java & Python,NPTEL,Beginner,3 weeks,Certificate on completion,4.6,0
+c4,REST APIs,Paid,Production REST API Architecture,Coursera,Intermediate,6 weeks,Industry certificate,4.7,1499
+c5,Java,Free,Java Programming Fundamentals,freeCodeCamp,Beginner,5 weeks,Certificate on completion,4.8,0
+c6,SQL,Free,SQL & Relational Databases,Khan Academy,Beginner,3 weeks,No certificate,4.6,0
+c7,DSA,Free,Data Structures & Algorithms,NPTEL,Intermediate,8 weeks,Certificate on completion,4.8,0
+c8,DSA,Paid,Cracking Coding Interviews with DSA,Udemy,Intermediate,10 weeks,Industry certificate,4.9,1699
+c9,Python,Free,Python for Everybody,freeCodeCamp,Beginner,4 weeks,Certificate on completion,4.9,0
+c10,Data Visualization,Paid,Data Visualization with Power BI & Python,Coursera,Intermediate,6 weeks,Industry certificate,4.7,1199
+c11,Cybersecurity Basics,Free,Introduction to Cybersecurity,NPTEL,Beginner,4 weeks,Certificate on completion,4.6,0
+c12,Figma,Free,UI/UX Design with Figma,YouTube,Beginner,3 weeks,No certificate,4.5,0

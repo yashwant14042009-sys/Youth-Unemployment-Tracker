@@ -1,0 +1,25 @@
+record_id,record_type,role_or_topic,text,skills
+nlp_001,resume,Software Developer,"Built a Java REST API with Spring Boot, SQL, Git, unit tests, and documented endpoints.",Java|REST APIs|Spring Boot|SQL|Git
+nlp_002,job,Software Developer,"Develop backend services using Java and Spring Boot. Design REST APIs, write SQL queries, use Git, and test code.",Java|Spring Boot|REST APIs|SQL|Git
+nlp_003,resume,Software Developer,"Created a web application with Python, Flask, PostgreSQL, Docker, and automated testing.",Python|Flask|PostgreSQL|Docker
+nlp_004,job,Software Developer,"The engineer will build reliable APIs, maintain services, review code, and collaborate with product teams.",APIs|Python|Java|Docker
+nlp_005,resume,Data Analyst,"Analyzed sales data using SQL, Excel, Python, statistics, and Power BI dashboards.",SQL|Excel|Python|Statistics|Power BI
+nlp_006,job,Data Analyst,"Prepare reports and dashboards. Use SQL and Excel to clean datasets, apply statistics, and communicate findings.",SQL|Excel|Statistics|Power BI
+nlp_007,resume,Data Analyst,Built Python data pipelines and Tableau visualizations to track customer retention and revenue.,Python|Tableau|Data Visualization
+nlp_008,job,Data Analyst,"Candidates should explain data clearly and work with Python, SQL, visualization, and business metrics.",Python|SQL|Data Visualization
+nlp_009,resume,UI/UX Designer,Designed mobile prototypes in Figma and conducted usability interviews with users.,Figma|Prototyping|User Research
+nlp_010,job,UI/UX Designer,"Create accessible interfaces, prototype flows, run user research, and collaborate with engineering.",Figma|Prototyping|User Research
+nlp_011,resume,Digital Marketer,"Planned SEO content, measured campaign analytics, and managed social media calendars.",SEO|Content Writing|Analytics|Social Media
+nlp_012,job,Digital Marketer,"Write campaign content, improve search rankings, and report channel performance using analytics.",SEO|Content Writing|Analytics
+nlp_013,interview_reference,Communication,"I clarified the project goal, divided the work with my team, and reported progress to stakeholders.",communication|teamwork|planning
+nlp_014,interview_answer,Communication,"I worked with my teammates, agreed on tasks, and kept the project group updated.",communication|teamwork|planning
+nlp_015,interview_reference,Problem Solving,"I reproduced the bug, checked the logs, found the failing change, and tested the fix.",debugging|logs|testing
+nlp_016,interview_answer,Problem Solving,"I checked the error logs, isolated the recent change, and verified the repair with tests.",debugging|logs|testing
+nlp_017,course,Python,"Learn Python programming fundamentals, functions, data structures, and practical exercises.",Python|Data Structures
+nlp_018,course,SQL,"Practice SELECT queries, joins, aggregation, and relational database design with sample tables.",SQL|Database
+nlp_019,course,Career Readiness,"Build a project portfolio, practise clear interview answers, and prepare a structured job search.",Portfolio|Interview|Communication
+nlp_020,resume,Cybersecurity Analyst,"Monitored Linux systems, reviewed network logs, and documented security incidents.",Linux|Networking|Cybersecurity
+nlp_021,job,Cybersecurity Analyst,"Investigate alerts, analyze network traffic, document findings, and support incident response.",Networking|Cybersecurity|Linux
+nlp_022,resume,Business Analyst,"Mapped requirements, interviewed users, wrote SQL checks, and presented process changes.",Requirement Analysis|SQL|Communication
+nlp_023,job,Business Analyst,"Gather requirements, document workflows, analyze data, and communicate decisions to stakeholders.",Requirement Analysis|Analytics|Communication
+nlp_024,resume,Java Developer,"Implemented object-oriented Java modules, wrote unit tests, and reviewed pull requests with Git.",Java|Git|Testing

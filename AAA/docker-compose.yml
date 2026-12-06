@@ -1,0 +1,29 @@
+services:
+  ycp:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "${YCP_BIND_ADDRESS:-127.0.0.1}:${YCP_PORT:-8000}:8000"
+    environment:
+      YCP_HOST: 0.0.0.0
+      YCP_PORT: 8000
+      PORT: 8000
+      YCP_DB_PATH: /app/persistence/ycp_platform.db
+      YCP_CORS_ORIGINS: "${YCP_CORS_ORIGINS:-}"
+    volumes:
+      - ycp_data:/app/persistence
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+
+volumes:
+  ycp_data:
+

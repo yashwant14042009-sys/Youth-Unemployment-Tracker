@@ -1,0 +1,70 @@
+{
+  "trained_at_utc": "2026-11-30T04:05:06.029373+00:00",
+  "dataset_files": [
+    "readiness_dataset.csv",
+    "job_matching_dataset.csv",
+    "interview_qa_dataset.csv",
+    "interview_accuracy_dataset.csv",
+    "camera_gaze_dataset.csv",
+    "speech_stt_dataset.npz",
+    "tts_lexicon.json"
+  ],
+  "data_notice": "The checked-in datasets are synthetic/demo data. The trainer does not verify provenance if files are replaced. Metrics measure fit to the loaded files only, not real-world performance.",
+  "models": {
+    "ReadinessNeuralNet": {
+      "train_mae": 2.1,
+      "test_mae": 2.067,
+      "r2": 0.9494,
+      "epochs": 300,
+      "samples": 1000
+    },
+    "PlacementClassifierNet": {
+      "accuracy": 0.855,
+      "precision": 0.8095,
+      "bce_loss": 0.3037,
+      "epochs": 400
+    },
+    "JobMatchRankerNet": {
+      "test_mae": 2.68,
+      "cls_accuracy": 0.9437,
+      "epochs": 250
+    },
+    "InterviewNLPModel": {
+      "test_mae": 8.35,
+      "vocab_size": 128,
+      "epochs": 200
+    },
+    "GazeAttentionNet": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "epochs": 300
+    },
+    "SpeechRecognizerModel": {
+      "accuracy": 1.0,
+      "vocab_size": 30,
+      "epochs": 250
+    },
+    "TextToSpeechModel": {
+      "phonemes": 22,
+      "sample_rate": 16000,
+      "base_f0": 135.0,
+      "model": "FormantSynthesis"
+    },
+    "InterviewAccuracyClassifier": {
+      "test_accuracy": 0.7946,
+      "test_macro_f1": 0.77,
+      "training_samples": 280,
+      "test_samples": 112,
+      "held_out_questions": 4,
+      "classes": [
+        "incorrect",
+        "partially_correct",
+        "correct"
+      ],
+      "data_source": "synthetic",
+      "epochs": 700
+    }
+  }
+}

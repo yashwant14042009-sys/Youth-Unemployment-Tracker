@@ -1,0 +1,11 @@
+job_id,company,role,job_type,location,interview_date,deadline,eligibility,required_skills,salary_lpa,demand_index
+j1,Nimbus Labs,Junior Java Developer,Job,Bengaluru,2026-11-05,2026-10-28,"B.E/B.Tech CS/IT, 60%+","Java|SQL|Spring Boot|DSA|Git",6.5,92
+j2,Kaveri Systems,Backend Intern,Internship,Chennai (hybrid),2026-11-02,2026-10-25,"2nd to 4th year, any engineering branch","Java|SQL|Git|REST APIs",3.6,85
+j3,BrightPath Analytics,Data Analyst Trainee,Job,Pune,2026-11-12,2026-11-01,"Any graduate, 55%+","SQL|Excel|Python|Data Visualization|Statistics",5.8,89
+j4,PixelForge Studio,UI Developer,Job,Remote,2026-11-09,2026-10-30,"Any graduate with portfolio","HTML/CSS|JavaScript|Figma|Git",5.4,81
+j5,Vantage Cyber,SOC Analyst Trainee,Job,Hyderabad,2026-11-18,2026-11-06,"B.E/B.Tech/B.Sc IT","Networking|Linux|Cybersecurity Basics|Python",6.2,94
+j6,Orchid Digital,Marketing Intern,Internship,Mumbai,2026-10-30,2026-10-22,"Any stream, 1st to final year","SEO|Content Writing|Social Media|Analytics",3.0,76
+j7,Sahyadri Bank Tech,Software Engineer Trainee,Job,Kochi,2026-11-14,2026-11-03,"B.E/B.Tech, no active backlogs","Java|SQL|DSA|Git|REST APIs",7.0,90
+j8,GreenGrid Energy,Business Analyst Intern,Internship,Delhi,2026-11-08,2026-10-31,"Final year or recent graduate","Excel|SQL|Data Visualization|Requirement Analysis",4.2,83
+j9,Aether Cloud,Junior Python Engineer,Job,Bengaluru,2026-11-22,2026-11-12,"B.E/B.Tech/MCA, 60%+","Python|SQL|REST APIs|Git|DSA",7.2,95
+j10,FinPulse Tech,BI Analyst Trainee,Job,Hyderabad,2026-11-24,2026-11-15,"Any graduate with SQL skills","SQL|Power BI|Excel|Statistics|Data Visualization",6.0,88

@@ -1,0 +1,1668 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Youth Career Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+:root{
+  --bg:#eef0fb; --surface:#fff; --ink:#1a1d2e; --muted:#7c7f9a; --line:#e2e4f0;
+  --accent:#5c5ff3; --a2:#7c5ff5; --aink:#fff;
+  --soft:#ededfe; --hi:#f9b34c; --hi-s:#fff4e0;
+  --good:#22c55e; --good-s:#dcfce7; --warn:#f59e0b; --warn-s:#fef3c7;
+  --bad:#ef4444; --bad-s:#fee2e2; --pink:#ec4899; --pink-s:#fce7f3;
+  --nav-w:220px;
+  --f:"Plus Jakarta Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",monospace;
+  --sh:0 1px 3px rgba(92,95,243,.08),0 4px 16px rgba(92,95,243,.06);
+  --sh2:0 2px 8px rgba(92,95,243,.12),0 8px 24px rgba(92,95,243,.1);
+}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--f)}
+h1,h2,h3,h4{font-family:var(--f);font-weight:700;line-height:1.2}
+h2{font-size:1.4rem} h3{font-size:1rem} h4{font-size:.85rem}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ═══ AUTH SCREENS ═══ */
+#authWrap{
+  min-height:100vh;display:grid;grid-template-columns:1fr 1fr;
+}
+.auth-panel{
+  background:linear-gradient(145deg,#4f52e8 0%,#7c5ff5 50%,#b05af5 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:48px;position:relative;overflow:hidden;
+}
+.auth-panel-inner{
+  position:relative;z-index:2;text-align:center;color:#fff;max-width:380px;
+}
+.auth-panel-inner h1{font-size:2rem;font-weight:800;margin-bottom:12px;line-height:1.15}
+.auth-panel-inner p{font-size:.95rem;opacity:.85;line-height:1.6}
+/* Floating illustration blobs */
+.blob{position:absolute;border-radius:50%;filter:blur(0px);opacity:.18}
+.blob1{width:200px;height:200px;background:#fff;top:-60px;left:-60px}
+.blob2{width:140px;height:140px;background:#f9b34c;bottom:40px;right:-40px}
+.blob3{width:90px;height:90px;background:#fff;bottom:160px;left:30px}
+
+/* Illustration SVG inside panel */
+.illus-wrap{margin:28px auto 0;max-width:300px}
+
+/* Stats floating cards */
+.float-cards{margin-top:24px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.fc{background:rgba(255,255,255,.18);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);
+    border-radius:14px;padding:12px 18px;display:flex;align-items:center;gap:12px;width:260px;text-align:left}
+.fc-icon{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-size:1.2rem;flex:none}
+.fc .fc-title{font-size:.78rem;opacity:.75;font-weight:500}
+.fc .fc-val{font-size:1rem;font-weight:800;color:#fff}
+
+/* ── form side ── */
+.auth-form{background:var(--surface);display:flex;align-items:center;justify-content:center;padding:48px 40px}
+.auth-box{width:100%;max-width:400px}
+.auth-box h2{font-size:1.6rem;margin-bottom:4px}
+.auth-box .sub{color:var(--muted);font-size:.9rem;margin-bottom:28px}
+.auth-tabs{display:flex;gap:0;border-bottom:2px solid var(--line);margin-bottom:24px}
+.auth-tab{background:none;border:none;padding:10px 20px;font-weight:600;font-size:.95rem;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-2px;transition:.15s}
+.auth-tab.active{color:var(--accent);border-bottom-color:var(--accent)}
+.f-group{display:flex;flex-direction:column;gap:5px;margin-bottom:16px}
+.f-group label{font-weight:600;font-size:.88rem}
+.f-group input,.f-group select{
+  background:var(--bg);border:1.5px solid var(--line);border-radius:10px;
+  padding:10px 14px;font-size:.95rem;transition:.15s;width:100%;
+}
+.f-group input:focus,.f-group select:focus{border-color:var(--accent);background:#fff;outline:none}
+.f-hint{font-size:.78rem;color:var(--muted);margin-top:2px}
+.auth-btn{
+  width:100%;background:linear-gradient(135deg,var(--accent),var(--a2));color:#fff;border:0;
+  border-radius:12px;padding:12px;font-weight:800;font-size:1rem;cursor:pointer;
+  box-shadow:0 4px 16px rgba(92,95,243,.35);transition:.15s;margin-top:4px;
+}
+.auth-btn:hover{opacity:.9;transform:translateY(-1px)}
+.auth-divider{text-align:center;color:var(--muted);font-size:.85rem;margin:14px 0;position:relative}
+.auth-divider::before,.auth-divider::after{content:"";position:absolute;top:50%;width:42%;height:1px;background:var(--line)}
+.auth-divider::before{left:0} .auth-divider::after{right:0}
+.social-row{display:flex;gap:10px;margin-bottom:16px}
+.social-btn{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:9px;cursor:pointer;font-size:.88rem;font-weight:600;display:flex;align-items:center;justify-content:center;gap:7px;transition:.15s}
+.social-btn:hover{border-color:var(--accent);background:var(--soft)}
+.auth-switch{text-align:center;font-size:.88rem;color:var(--muted);margin-top:20px}
+.auth-switch a{color:var(--accent);font-weight:700;cursor:pointer;text-decoration:none}
+.auth-error{background:var(--bad-s);color:var(--bad);border-radius:8px;padding:8px 12px;font-size:.85rem;font-weight:600;margin-bottom:12px;display:none}
+.auth-error.show{display:block}
+
+/* ═══ APP SHELL ═══ */
+#appWrap{display:none}
+.top{
+  position:sticky;top:env(safe-area-inset-top,0);z-index:5;
+  background:var(--surface);border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:14px;padding:0 24px;height:60px;
+  box-shadow:var(--sh);
+}
+.brand{font:800 1.1rem var(--f);display:flex;align-items:center;gap:9px;color:var(--accent);flex:none;width:calc(var(--nav-w) - 24px)}
+.brand-logo{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--a2));display:grid;place-items:center;flex:none}
+.brand-logo svg{width:18px;height:18px}
+.search-wrap{flex:1;max-width:360px;position:relative}
+.search-wrap input{width:100%;background:var(--bg);border:1.5px solid var(--line);border-radius:24px;padding:8px 14px 8px 36px;font-size:.88rem;transition:.15s}
+.search-wrap input:focus{border-color:var(--accent);background:#fff;outline:none}
+.si{position:absolute;left:12px;top:50%;transform:translateY(-50%);opacity:.4;font-size:13px;pointer-events:none}
+.top-right{display:flex;align-items:center;gap:10px;margin-left:auto}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:24px;overflow:hidden;background:var(--bg)}
+.seg button{border:0;background:none;padding:6px 14px;cursor:pointer;color:var(--muted);font-weight:600;font-size:.82rem;transition:.15s}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff;border-radius:22px}
+.ava{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--pink));display:grid;place-items:center;color:#fff;font-weight:800;font-size:.8rem;flex:none;cursor:pointer;border:2px solid var(--surface);box-shadow:0 0 0 2px var(--accent)}
+.notif-btn{background:none;border:none;cursor:pointer;font-size:1.1rem;position:relative;padding:4px}
+
+.shell{display:grid;grid-template-columns:var(--nav-w) minmax(0,1fr);min-height:calc(100vh - 60px)}
+.shell.setup-mode{grid-template-columns:minmax(0,1fr)}
+.shell.setup-mode main{width:100%;max-width:1080px;margin:0 auto;padding:36px clamp(18px,4vw,48px)}
+.shell.setup-mode #main .card{width:100%;max-width:720px}
+nav.side{
+  background:var(--surface);border-right:1px solid var(--line);
+  display:flex;flex-direction:column;gap:1px;
+  padding:16px 10px;position:sticky;top:60px;align-self:start;
+  height:calc(100vh - 60px);overflow-y:auto;
+}
+nav.side button{
+  text-align:left;border:0;background:none;padding:9px 12px;border-radius:10px;
+  cursor:pointer;color:var(--muted);font-weight:500;font-size:.88rem;
+  display:flex;align-items:center;gap:9px;transition:.12s;white-space:nowrap;
+}
+nav.side button:hover{background:var(--soft);color:var(--accent)}
+nav.side button[aria-current="page"]{background:var(--soft);color:var(--accent);font-weight:700}
+nav.side .nav-sep{height:1px;background:var(--line);margin:8px 4px}
+.navico{font-size:1rem;width:20px;text-align:center;flex:none}
+
+main{min-width:0;display:flex;flex-direction:column;gap:20px;padding:24px}
+.head{display:flex;flex-direction:column;gap:4px;padding-bottom:4px}
+.head p{color:var(--muted);font-size:.88rem;max-width:65ch}
+
+/* cards */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0;box-shadow:var(--sh)}
+.card.accent-card{background:linear-gradient(135deg,var(--accent),var(--a2));border:0;color:#fff}
+.card.accent-card .muted,.card.accent-card p{color:rgba(255,255,255,.75)}
+.card.accent-card h3{color:#fff}
+.card.hi-card{background:linear-gradient(135deg,#fff8ec,#fff3d6);border:1.5px solid var(--hi)}
+.card.good-card{background:var(--good-s);border:1.5px solid var(--good)}
+
+/* layout utils */
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.grid2{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.row.sb{justify-content:space-between}
+.stack{display:flex;flex-direction:column;gap:12px}
+.muted{color:var(--muted)} .small{font-size:.82rem} .mono{font-family:var(--mono)}
+
+/* buttons */
+.btn{background:linear-gradient(135deg,var(--accent),var(--a2));color:#fff;border:0;border-radius:10px;
+  padding:9px 18px;font-weight:700;cursor:pointer;font-size:.86rem;
+  box-shadow:0 2px 8px rgba(92,95,243,.3);transition:.15s;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{opacity:.9;transform:translateY(-1px)}
+.btn.ghost{background:none;color:var(--accent);border:1.5px solid var(--accent);box-shadow:none}
+.btn.ghost:hover{background:var(--soft)}
+.btn.sm{padding:5px 12px;font-size:.8rem;border-radius:8px}
+.btn:disabled{opacity:.4;cursor:default;transform:none}
+
+/* chips + tags */
+.chip{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 13px;cursor:pointer;font-size:.82rem;font-weight:500;transition:.12s}
+.chip[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.tag{display:inline-flex;align-items:center;border-radius:7px;padding:2px 9px;font-size:.75rem;font-weight:600;background:var(--soft);color:var(--accent)}
+.tag.good{background:var(--good-s);color:#15803d}
+.tag.warn{background:var(--warn-s);color:#92400e}
+.tag.bad{background:var(--bad-s);color:#991b1b}
+.tag.miss{background:var(--bad-s);border:1px dashed var(--bad);color:#991b1b}
+.tag.ok{background:var(--good-s);border:1px solid var(--good);color:#15803d}
+.tag.pink{background:var(--pink-s);color:#9d174d}
+.tag.hi{background:var(--hi-s);color:#92400e}
+
+/* bars */
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar b{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--a2));border-radius:99px}
+.bar.good b{background:linear-gradient(90deg,#16a34a,var(--good))}
+.bar.warn b{background:linear-gradient(90deg,#d97706,var(--warn))}
+.bar.bad b{background:linear-gradient(90deg,#dc2626,var(--bad))}
+
+/* inputs */
+input[type=text],input[type=date],input[type=email],input[type=password],select,textarea{
+  width:100%;background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;transition:.15s}
+input[type=text]:focus,input[type=date]:focus,select:focus,textarea:focus,
+input[type=email]:focus,input[type=password]:focus{border-color:var(--accent);background:#fff;outline:none}
+textarea{min-height:100px;resize:vertical}
+label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.88rem}
+
+/* ring */
+.score{font:800 2.4rem var(--f);font-variant-numeric:tabular-nums;
+  background:linear-gradient(135deg,var(--accent),var(--pink));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.ring{width:150px;height:150px;flex:none}
+
+/* list / kanban */
+.list{display:flex;flex-direction:column}
+.list>div{padding:12px 0;border-top:1px solid var(--line)}
+.list>div:first-child{border-top:0;padding-top:0}
+.kan{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kan>div{background:var(--bg);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:90px}
+.kan h4{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.mini{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px;font-size:.86rem;display:flex;flex-direction:column;gap:6px;box-shadow:var(--sh)}
+
+/* steps */
+.steps{display:flex;flex-direction:column}
+.step{display:grid;grid-template-columns:28px 1fr;gap:12px;padding-bottom:18px;position:relative}
+.step:not(:last-child)::before{content:"";position:absolute;left:13px;top:28px;bottom:0;width:2px;background:var(--line)}
+.dot{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:.75rem;font-weight:700;background:var(--surface)}
+.dot.done{background:var(--good);border-color:var(--good);color:#fff}
+.dot.prog{border-color:var(--accent);background:var(--soft);color:var(--accent)}
+
+.opt{text-align:left;width:100%;background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;cursor:pointer;transition:.12s}
+.opt:hover{border-color:var(--accent);background:var(--soft)}
+
+.scroll{overflow-x:auto}
+.scroll svg{min-width:760px;width:100%;height:auto;display:block}
+svg .bx{fill:var(--surface);stroke:var(--line);stroke-width:1.5}
+svg .ac{fill:var(--soft);stroke:var(--accent);stroke-width:1.5}
+svg .hi{fill:var(--hi);stroke:none}
+svg .t{fill:var(--ink);font:600 13px var(--f)}
+svg .s{fill:var(--muted);font:12px var(--f)}
+svg .tx{fill:var(--accent);font:700 14px var(--f)}
+svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none}
+svg .ah{fill:var(--muted)}
+svg .dk{fill:#1a1d2e;font:700 12px var(--f)}
+
+/* stat strip */
+.stat-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stat-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--sh);min-width:0;overflow:hidden}
+.stat-box>*{min-width:0}
+.stat-box .ring{width:clamp(96px,14vw,150px);height:auto}
+.stat-num{font:800 2rem var(--f);line-height:1}
+.stat-delta{font-size:.78rem;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--good-s);color:#15803d}
+.stat-delta.down{background:var(--bad-s);color:#991b1b}
+
+/* upgrade banner */
+.upgrade-banner{background:linear-gradient(135deg,var(--hi-s),#fff9f2);border:1.5px solid var(--hi);border-radius:14px;padding:18px 20px}
+
+/* course card */
+.course-thumb{height:80px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:2rem;margin-bottom:10px}
+
+/* toast */
+#toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0));left:50%;transform:translateX(-50%);
+  background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:12px;font-weight:600;font-size:.86rem;
+  z-index:99;opacity:0;pointer-events:none;transition:.2s;white-space:nowrap;box-shadow:var(--sh2)}
+#toast.on{opacity:1}
+
+/* welcome card on dash */
+.welcome-card{background:linear-gradient(135deg,var(--accent) 0%,var(--a2) 60%,var(--pink) 100%);border:0;color:#fff;position:relative;overflow:hidden}
+.welcome-card .wc-bg{position:absolute;right:-20px;top:-20px;opacity:.12;font-size:140px;line-height:1;user-select:none}
+.welcome-card h2{color:#fff;font-size:1.3rem}
+.welcome-card p{color:rgba(255,255,255,.8);font-size:.88rem}
+.welcome-card .btn{background:rgba(255,255,255,.2);box-shadow:none;border:1.5px solid rgba(255,255,255,.4)}
+.welcome-card .btn:hover{background:rgba(255,255,255,.35)}
+
+/* skill tracker bars */
+.skill-track-row{display:flex;align-items:center;gap:10px;font-size:.86rem}
+.skill-track-row span:first-child{width:120px;flex:none;font-weight:600}
+.skill-track-row .bar{flex:1}
+.skill-track-row span:last-child{width:36px;text-align:right;font-weight:700;color:var(--accent)}
+
+/* job feed card */
+.jf-card{background:linear-gradient(135deg,#1a1d2e,#2d2f52);color:#fff;border-radius:14px;padding:20px}
+.jf-co{font-size:.8rem;opacity:.6;margin-bottom:4px}
+.jf-role{font-size:1.1rem;font-weight:800;margin-bottom:2px}
+.jf-pay{font-size:.82rem;opacity:.7;margin-bottom:12px}
+.jf-btn{background:#fff;color:var(--accent);border:0;border-radius:8px;padding:8px 16px;font-weight:700;font-size:.82rem;cursor:pointer}
+
+/* mock interview offer */
+.offer-pill{background:var(--good-s);border:1.5px solid var(--good);color:#15803d;border-radius:9px;padding:3px 10px;font-size:.75rem;font-weight:700}
+
+/* upcoming card */
+.upcoming-item{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.upcoming-item:first-child{border-top:0;padding-top:0}
+.up-icon{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:1.3rem;flex:none}
+.up-prog{height:5px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:5px}
+.up-prog b{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--a2))}
+
+/* community */
+.community-box{background:var(--bg);border-radius:12px;padding:16px;text-align:center}
+.ava-row{display:flex;justify-content:center;margin-bottom:8px}
+.ava-row .ava{margin-left:-8px;border:2px solid var(--surface)}
+.ava-row .ava:first-child{margin-left:0}
+
+/* responsive */
+@media(max-width:820px){
+  #authWrap{grid-template-columns:1fr}
+  .auth-panel{display:none}
+  .shell{grid-template-columns:minmax(0,1fr)}
+  nav.side{position:static;flex-direction:row;overflow-x:auto;padding:8px;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+  nav.side button{flex:none}
+  nav.side .nav-sep{display:none}
+  main{padding:14px}
+  .grid2{grid-template-columns:1fr}
+  .stat-strip{grid-template-columns:1fr}
+}
+@media(min-width:1500px){.stat-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* ═══ PROCTOR, VOICE & ANALYTICS ═══ */
+.navico{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;flex:none}
+.navico svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.proctor-grid{display:grid;grid-template-columns:1fr 260px;gap:16px;align-items:start}
+@media(max-width:860px){.proctor-grid{grid-template-columns:1fr}}
+.proctor-box{background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--sh)}
+.proctor-box.alert{border-color:var(--bad);background:#fff5f5;animation:pulseWarn 1s infinite alternate}
+@keyframes pulseWarn{from{box-shadow:0 0 0 0 rgba(239,68,68,.25)}to{box-shadow:0 0 0 6px rgba(239,68,68,.08)}}
+.proctor-video{width:100%;aspect-ratio:4/3;background:#0f172a;border-radius:10px;object-fit:cover;transform:scaleX(-1)}
+.proctor-warn{background:var(--bad-s);color:#991b1b;border:1px solid var(--bad);border-radius:10px;padding:10px 12px;font-size:.84rem;font-weight:700;margin-top:8px;display:flex;align-items:center;gap:8px}
+.voice-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px;background:var(--bg);border-radius:10px;border:1px solid var(--line)}
+.voice-btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.86rem;cursor:pointer;background:var(--accent);color:#fff;transition:.15s}
+.voice-btn.listening{background:var(--bad);animation:pulseWarn .8s infinite alternate}
+.voice-btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.chart-img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.kpi-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.kpi-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--sh)}
+.kpi-val{font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1.2}
+.kpi-lbl{font-size:.78rem;color:var(--muted);margin-top:4px}
+</style>
+</head>
+<body>
+
+<!-- ═══ AUTH ═══ -->
+<div id="authWrap">
+  <!-- Left illustrated panel -->
+  <div class="auth-panel">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+    <div class="auth-panel-inner">
+      <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:24px">
+        <div style="width:40px;height:40px;background:rgba(255,255,255,.25);border-radius:12px;display:grid;place-items:center;">
+          <svg width="22" height="22" fill="none" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2" fill="#fff"/><rect x="13" y="3" width="8" height="8" rx="2" fill="rgba(255,255,255,.6)"/><rect x="3" y="13" width="8" height="8" rx="2" fill="rgba(255,255,255,.6)"/><rect x="13" y="13" width="8" height="8" rx="2" fill="#fff"/></svg>
+        </div>
+        <span style="font:800 1.2rem var(--f);color:#fff">Youth Career Platform</span>
+      </div>
+
+      <!-- Dashboard illustration -->
+      <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;border-radius:16px;background:rgba(255,255,255,.1);padding:16px">
+        <!-- main card -->
+        <rect x="10" y="10" width="200" height="130" rx="12" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
+        <text x="22" y="30" font-family="system-ui" font-size="9" fill="rgba(255,255,255,.6)">Skill Tracker</text>
+        <!-- bars -->
+        <rect x="22" y="38" width="80" height="6" rx="3" fill="rgba(255,255,255,.15)"/>
+        <rect x="22" y="38" width="60" height="6" rx="3" fill="#fff"/>
+        <text x="108" y="44" font-family="system-ui" font-size="8" fill="#fff" font-weight="700">75%</text>
+        <rect x="22" y="52" width="80" height="6" rx="3" fill="rgba(255,255,255,.15)"/>
+        <rect x="22" y="52" width="30" height="6" rx="3" fill="#f9b34c"/>
+        <text x="108" y="58" font-family="system-ui" font-size="8" fill="#f9b34c" font-weight="700">37%</text>
+        <rect x="22" y="66" width="80" height="6" rx="3" fill="rgba(255,255,255,.15)"/>
+        <rect x="22" y="66" width="50" height="6" rx="3" fill="#ec4899"/>
+        <text x="108" y="72" font-family="system-ui" font-size="8" fill="#ec4899" font-weight="700">62%</text>
+        <!-- lessons took -->
+        <text x="22" y="92" font-family="system-ui" font-size="18" fill="#fff" font-weight="800">Your plan</text>
+        <text x="22" y="104" font-family="system-ui" font-size="8" fill="rgba(255,255,255,.6)">Personal progress</text>
+        <rect x="80" y="78" width="40" height="20" rx="6" fill="rgba(249,179,76,.25)"/>
+        <text x="92" y="91" font-family="system-ui" font-size="8" fill="#f9b34c" font-weight="700">YCP</text>
+        <!-- hours -->
+        <text x="22" y="122" font-family="system-ui" font-size="12" fill="#fff" font-weight="800">Saved to your account</text>
+        <text x="22" y="133" font-family="system-ui" font-size="7" fill="rgba(255,255,255,.6)">Your data, across sessions</text>
+        <!-- right panel calendar -->
+        <rect x="220" y="10" width="90" height="90" rx="12" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
+        <text x="232" y="27" font-family="system-ui" font-size="8" fill="rgba(255,255,255,.7)">Jun  2026</text>
+        <!-- calendar grid -->
+        <text x="230" y="40" font-family="system-ui" font-size="7" fill="rgba(255,255,255,.5)">S M T W T F S</text>
+        <text x="230" y="52" font-family="system-ui" font-size="7" fill="rgba(255,255,255,.8)">1  2  3  4  5  6  7</text>
+        <circle cx="244" cy="62" r="7" fill="var(--accent)"/>
+        <text x="230" y="65" font-family="system-ui" font-size="7" fill="rgba(255,255,255,.8)">8  </text>
+        <text x="244" y="65" font-family="system-ui" font-size="7" fill="#fff" font-weight="800">9</text>
+        <text x="252" y="65" font-family="system-ui" font-size="7" fill="rgba(255,255,255,.8)"> 10 11 12 13</text>
+        <circle cx="295" cy="76" r="7" fill="rgba(255,255,255,.25)"/>
+        <text x="230" y="78" font-family="system-ui" font-size="7" fill="rgba(255,255,255,.8)">14 15 16 17 18 </text>
+        <text x="295" y="78" font-family="system-ui" font-size="7" fill="#fff" font-weight="800">19</text>
+        <!-- course recommendation -->
+        <rect x="220" y="110" width="90" height="30" rx="8" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
+        <text x="230" y="122" font-family="system-ui" font-size="7.5" fill="#fff" font-weight="700">Figma Pro</text>
+        <text x="230" y="133" font-family="system-ui" font-size="6.5" fill="rgba(255,255,255,.6)">62% complete</text>
+        <rect x="230" y="136" width="70" height="3" rx="2" fill="rgba(255,255,255,.15)"/>
+        <rect x="230" y="136" width="43" height="3" rx="2" fill="#22c55e"/>
+        <!-- job feed card -->
+        <rect x="10" y="150" width="130" height="42" rx="10" fill="rgba(26,29,46,.7)" stroke="rgba(255,255,255,.1)" stroke-width="1"/>
+        <text x="22" y="166" font-family="system-ui" font-size="7" fill="rgba(255,255,255,.5)">Senior Product Designer</text>
+        <text x="22" y="177" font-family="system-ui" font-size="8" fill="#fff" font-weight="700">$72–80/hr</text>
+        <rect x="22" y="182" width="60" height="6" rx="3" fill="rgba(255,255,255,.12)"/>
+        <!-- mock interview offer -->
+        <rect x="150" y="150" width="80" height="42" rx="10" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
+        <rect x="156" y="156" width="22" height="8" rx="4" fill="#22c55e"/>
+        <text x="158" y="162" font-family="system-ui" font-size="5.5" fill="#fff" font-weight="800">OFFER</text>
+        <text x="156" y="172" font-family="system-ui" font-size="6.5" fill="#fff" font-weight="700">Mock Interview</text>
+        <text x="156" y="181" font-family="system-ui" font-size="6" fill="rgba(255,255,255,.6)">Practice tool</text>
+        <!-- floating 3D shapes hint -->
+        <circle cx="285" cy="155" r="12" fill="rgba(249,179,76,.5)"/>
+        <circle cx="302" cy="168" r="8" fill="rgba(236,72,153,.4)"/>
+        <circle cx="288" cy="175" r="5" fill="rgba(255,255,255,.3)"/>
+      </svg>
+
+      <div class="float-cards">
+        <div class="fc">
+          <div class="fc-icon" style="background:rgba(249,179,76,.25)">🎯</div>
+          <div>
+            <div class="fc-title">Job Readiness Score</div>
+            <div class="fc-val">78 / 100</div>
+          </div>
+        </div>
+        <div class="fc">
+          <div class="fc-icon" style="background:rgba(34,197,94,.25)">🚀</div>
+          <div>
+            <div class="fc-title">Students Placed</div>
+            <div class="fc-val">Your profile progress</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right form -->
+  <div class="auth-form">
+    <div class="auth-box">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:20px">
+        <div style="width:36px;height:36px;background:linear-gradient(135deg,var(--accent),var(--a2));border-radius:10px;display:grid;place-items:center">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2" fill="#fff"/><rect x="13" y="3" width="8" height="8" rx="2" fill="rgba(255,255,255,.6)"/><rect x="3" y="13" width="8" height="8" rx="2" fill="rgba(255,255,255,.6)"/><rect x="13" y="13" width="8" height="8" rx="2" fill="#fff"/></svg>
+        </div>
+        <span style="font:800 1rem var(--f);color:var(--accent)">YCP</span>
+      </div>
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tabLogin" onclick="showTab('login')">Log in</button>
+        <button class="auth-tab" id="tabSignup" onclick="showTab('signup')">Sign up</button>
+      </div>
+
+      <!-- LOGIN -->
+      <div id="loginForm">
+        <div class="auth-error" id="loginErr">Invalid email or password. Try again.</div>
+        <div class="social-row">
+          <button class="social-btn" onclick="googleAuth()">
+            <svg width="17" height="17" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.2l6.8-6.8C35.7 2.3 30.2 0 24 0 14.7 0 6.9 5.5 3 13.4l7.9 6.1C12.8 13.1 17.9 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h12.7c-.6 3-2.3 5.5-4.8 7.2l7.4 5.7c4.4-4.1 7.2-10 7.2-16.9z"/><path fill="#FBBC05" d="M10.9 28.6A14.7 14.7 0 0 1 9.5 24c0-1.6.3-3.1.8-4.5L2.4 13.4A23.9 23.9 0 0 0 0 24c0 3.8.9 7.4 2.5 10.6l8.4-6z"/><path fill="#34A853" d="M24 48c6.2 0 11.4-2 15.2-5.5l-7.4-5.7c-2.1 1.4-4.7 2.2-7.8 2.2-6.1 0-11.2-3.6-13.1-9l-7.9 6.1C6.9 42.5 14.7 48 24 48z"/></svg>
+            Google sign-in not configured
+          </button>
+        </div>
+        <div class="auth-divider">or</div>
+        <div class="f-group">
+          <label for="lemail">Email address</label>
+          <input type="email" id="lemail" placeholder="you@email.com" autocomplete="email" required maxlength="254">
+        </div>
+        <div class="f-group">
+          <label for="lpass">Password</label>
+          <input type="password" id="lpass" placeholder="Your password" autocomplete="current-password">
+          <span class="f-hint" style="text-align:right"><a href="#" style="color:var(--accent);font-weight:600;font-size:.78rem">Forgot password?</a></span>
+        </div>
+        <button class="auth-btn" onclick="doLogin()">Log in →</button>
+        <p class="auth-switch">Don't have an account? <a onclick="showTab('signup')">Sign up free</a></p>
+      </div>
+
+      <!-- SIGNUP -->
+      <div id="signupForm" style="display:none">
+        <div class="auth-error" id="signupErr">Please fill all required fields correctly.</div>
+        <div class="social-row">
+          <button class="social-btn" onclick="googleAuth()">
+            <svg width="17" height="17" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.2l6.8-6.8C35.7 2.3 30.2 0 24 0 14.7 0 6.9 5.5 3 13.4l7.9 6.1C12.8 13.1 17.9 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h12.7c-.6 3-2.3 5.5-4.8 7.2l7.4 5.7c4.4-4.1 7.2-10 7.2-16.9z"/><path fill="#FBBC05" d="M10.9 28.6A14.7 14.7 0 0 1 9.5 24c0-1.6.3-3.1.8-4.5L2.4 13.4A23.9 23.9 0 0 0 0 24c0 3.8.9 7.4 2.5 10.6l8.4-6z"/><path fill="#34A853" d="M24 48c6.2 0 11.4-2 15.2-5.5l-7.4-5.7c-2.1 1.4-4.7 2.2-7.8 2.2-6.1 0-11.2-3.6-13.1-9l-7.9 6.1C6.9 42.5 14.7 48 24 48z"/></svg>
+            Google sign-in not configured
+          </button>
+        </div>
+        <div class="auth-divider">or</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div class="f-group">
+            <label for="sfname">First name</label>
+            <input type="text" id="sfname" placeholder="Priya">
+          </div>
+          <div class="f-group">
+            <label for="slname">Last name</label>
+            <input type="text" id="slname" placeholder="Sharma">
+          </div>
+        </div>
+        <div class="f-group">
+          <label for="semail">Email address</label>
+          <input type="email" id="semail" placeholder="you@email.com" autocomplete="email" required maxlength="254">
+        </div>
+        <div class="f-group">
+          <label for="srole">I am a…</label>
+          <select id="srole">
+            <option value="student">Student / Job Seeker</option>
+            <option value="employer">Employer / HR</option>
+            <option value="mentor">Mentor / Alumni</option>
+          </select>
+        </div>
+        <div class="f-group">
+          <label for="scollege">College / Company</label>
+          <input type="text" id="scollege" placeholder="e.g. Anna University">
+        </div>
+        <div class="f-group">
+          <label for="spass">Password</label>
+          <input type="password" id="spass" placeholder="Min 8 characters" autocomplete="new-password">
+        </div>
+        <div class="f-group">
+          <label for="spass2">Confirm password</label>
+          <input type="password" id="spass2" placeholder="Repeat password" autocomplete="new-password">
+        </div>
+        <button class="auth-btn" onclick="doSignup()">Create account →</button>
+        <p class="auth-switch">Already have an account? <a onclick="showTab('login')">Log in</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ APP ═══ -->
+<div id="appWrap">
+<header class="top">
+  <div class="brand">
+    <div class="brand-logo">
+      <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2" fill="#fff"/><rect x="13" y="3" width="8" height="8" rx="2" fill="rgba(255,255,255,.6)"/><rect x="3" y="13" width="8" height="8" rx="2" fill="rgba(255,255,255,.6)"/><rect x="13" y="13" width="8" height="8" rx="2" fill="#fff"/></svg>
+    </div>
+    YCP
+  </div>
+  <div class="search-wrap">
+    <span class="si" style="display:inline-flex;align-items:center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+    <input type="text" placeholder="Search skills, jobs, courses…" aria-label="Search">
+  </div>
+  <div class="top-right">
+    <button class="notif-btn" title="Notifications" style="display:inline-flex;align-items:center;justify-content:center;color:var(--muted)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
+    <div class="seg" role="group" aria-label="Switch user type" id="roleSeg"></div>
+    <div class="ava" id="topAva" title="Profile" onclick="doLogout()">?</div>
+  </div>
+</header>
+<div class="shell">
+  <nav class="side" id="nav" aria-label="Sections"></nav>
+  <main id="main"></main>
+</div>
+</div>
+
+<div id="toast" role="status"></div>
+
+<script>
+if(window.location.protocol==='file:'){
+  const appUrl='http://127.0.0.1:8001/';
+  fetch(appUrl+'api/health',{mode:'no-cors'}).then(()=>window.location.replace(appUrl)).catch(()=>{
+    document.body.innerHTML='<main style="max-width:680px;margin:12vh auto;padding:32px;font:16px/1.6 system-ui;color:#1a1d2e"><h1>Start the Youth Career Platform</h1><p>Open the project folder and run <code>start_ycp.bat</code>. Then use the page it opens in Chrome so your account and AI features connect to the backend.</p></main>';
+  });
+}
+/* ═══ AUTH LOGIC ═══ */
+const SESSION_KEY='ycp-session';
+let activeSession=null;
+let saveTimer=null;
+try{localStorage.removeItem('ycp-users');localStorage.removeItem('ycp-v2')}catch(e){}
+
+function showTab(t){
+  document.getElementById('loginForm').style.display=t==='login'?'':'none';
+  document.getElementById('signupForm').style.display=t==='signup'?'':'none';
+  document.getElementById('tabLogin').classList.toggle('active',t==='login');
+  document.getElementById('tabSignup').classList.toggle('active',t==='signup');
+  document.getElementById('loginErr').classList.remove('show');
+  document.getElementById('signupErr').classList.remove('show');
+}
+
+function googleAuth(){
+  toast('Google sign-in is not configured. Use email sign-up instead.');
+}
+
+async function doLogin(){
+  const em=document.getElementById('lemail').value.trim();
+  const pw=document.getElementById('lpass').value;
+  const err=document.getElementById('loginErr');
+  if(!document.getElementById('lemail').checkValidity()){
+    err.textContent='Enter a valid email address, such as name@example.com.';err.classList.add('show');return;
+  }
+  try{
+    const u=await authRequest('/api/auth/login',{email:em,password:pw});
+    await loginUser(u);
+  }catch(e){err.textContent=e.message;err.classList.add('show');}
+}
+
+async function doSignup(){
+  const fn=document.getElementById('sfname').value.trim();
+  const ln=document.getElementById('slname').value.trim();
+  const em=document.getElementById('semail').value.trim();
+  const role=document.getElementById('srole').value;
+  const col=document.getElementById('scollege').value.trim();
+  const pw=document.getElementById('spass').value;
+  const pw2=document.getElementById('spass2').value;
+  const err=document.getElementById('signupErr');
+  if(!fn||!ln||!em||!pw){err.textContent='Please fill all required fields.';err.classList.add('show');return;}
+  if(!document.getElementById('semail').checkValidity()){err.textContent='Enter a valid email address, such as name@example.com.';err.classList.add('show');return;}
+  if(pw.length<8){err.textContent='Password must be at least 8 characters.';err.classList.add('show');return;}
+  if(pw!==pw2){err.textContent='Passwords do not match.';err.classList.add('show');return;}
+  try{
+    const u=await authRequest('/api/auth/register',{name:fn+' '+ln,email:em,password:pw,role,college_or_company:col||''});
+    await loginUser(u);
+  }catch(e){err.textContent=e.message;err.classList.add('show');}
+}
+
+async function loginUser(u){
+  if(!u.token)throw new Error('This session needs a fresh login. Please log in again.');
+  const profile=await profileRequest(u.token,'GET');
+  activeSession={id:u.id,name:u.name,email:u.email,role:u.role,token:u.token};
+  try{localStorage.setItem(SESSION_KEY,JSON.stringify(activeSession))}catch(e){}
+  S=makeAccountState(profile.state,u);
+  if(!accountProfileReady())S.ui.view='setup';
+  nlpLabState={text:S.nlpText||'',loading:false,result:null};
+  classicalMlState={key:'',loading:false,result:null};
+  document.getElementById('authWrap').style.display='none';
+  document.getElementById('appWrap').style.display='block';
+  document.getElementById('topAva').textContent=(u.name||'U').charAt(0).toUpperCase();
+  render();
+}
+
+function accountProfileReady(){
+  if(!activeSession)return false;
+  if(activeSession.role==='student')return Boolean(S.role&&String(S.dream||'').trim());
+  if(activeSession.role==='employer')return Boolean(String(S.company||'').trim());
+  return Boolean(String(S.company||'').trim()||String(S.dream||'').trim());
+}
+
+async function doLogout(){
+  if(!confirm('Log out?'))return;
+  clearTimeout(saveTimer);
+  if(activeSession?.token){
+    try{await profileRequest(activeSession.token,'PUT',S)}catch(e){}
+    try{await fetch(API_BASE+'/api/auth/logout',{method:'POST',headers:{Authorization:'Bearer '+activeSession.token}})}catch(e){}
+  }
+  activeSession=null;
+  try{localStorage.removeItem(SESSION_KEY)}catch(e){}
+  S=def();
+  nlpLabState={text:'',loading:false,result:null};
+  classicalMlState={key:'',loading:false,result:null};
+  document.getElementById('authWrap').style.display='grid';
+  document.getElementById('appWrap').style.display='none';
+}
+
+/* ═══ APP DATA ═══ */
+const ROLES={
+ 'Software Developer':{tech:['Java','SQL','Spring Boot','DSA','Git','REST APIs'],soft:['Communication','Teamwork','Problem Solving','Time Management'],elig:'B.E/B.Tech/BCA/MCA, 60% aggregate',level:'Intermediate'},
+ 'Data Analyst':{tech:['SQL','Excel','Python','Data Visualization','Statistics','Power BI'],soft:['Communication','Critical Thinking','Attention to Detail','Storytelling'],elig:'Any graduate with maths or statistics',level:'Intermediate'},
+ 'Digital Marketer':{tech:['SEO','Content Writing','Social Media','Analytics','Canva','Excel'],soft:['Creativity','Communication','Adaptability','Teamwork'],elig:'Any graduate, portfolio preferred',level:'Beginner to Intermediate'},
+ 'UI/UX Designer':{tech:['Figma','HTML/CSS','JavaScript','User Research','Prototyping','Git'],soft:['Empathy','Communication','Creativity','Feedback Handling'],elig:'Any graduate, design portfolio required',level:'Intermediate'},
+ 'Cybersecurity Analyst':{tech:['Networking','Linux','Cybersecurity Basics','Python','Cryptography','Git'],soft:['Attention to Detail','Problem Solving','Ethics','Communication'],elig:'B.E/B.Tech/BCA/B.Sc IT',level:'Intermediate'},
+ 'Business Analyst':{tech:['Excel','SQL','Data Visualization','Requirement Analysis','Power BI','Python'],soft:['Communication','Stakeholder Handling','Critical Thinking','Presentation'],elig:'Any graduate, MBA preferred for senior roles',level:'Intermediate'}
+};
+const SKILLS=[...new Set(Object.values(ROLES).flatMap(r=>r.tech))].sort();
+const JOBS=[
+ {id:'j1',co:'Nimbus Labs',role:'Junior Java Developer',type:'Job',loc:'Bengaluru',int:'2026-11-05',dl:'2026-10-28',elig:'B.E/B.Tech CS/IT, 60%+',skills:['Java','SQL','Spring Boot','DSA','Git']},
+ {id:'j2',co:'Kaveri Systems',role:'Backend Intern',type:'Internship',loc:'Chennai (hybrid)',int:'2026-11-02',dl:'2026-10-25',elig:'2nd to 4th year, any engineering branch',skills:['Java','SQL','Git','REST APIs']},
+ {id:'j3',co:'BrightPath Analytics',role:'Data Analyst Trainee',type:'Job',loc:'Pune',int:'2026-11-12',dl:'2026-11-01',elig:'Any graduate, 55%+',skills:['SQL','Excel','Python','Data Visualization','Statistics']},
+ {id:'j4',co:'PixelForge Studio',role:'UI Developer',type:'Job',loc:'Remote',int:'2026-11-09',dl:'2026-10-30',elig:'Any graduate with portfolio',skills:['HTML/CSS','JavaScript','Figma','Git']},
+ {id:'j5',co:'Vantage Cyber',role:'SOC Analyst Trainee',type:'Job',loc:'Hyderabad',int:'2026-11-18',dl:'2026-11-06',elig:'B.E/B.Tech/B.Sc IT',skills:['Networking','Linux','Cybersecurity Basics','Python']},
+ {id:'j6',co:'Orchid Digital',role:'Marketing Intern',type:'Internship',loc:'Mumbai',int:'2026-10-30',dl:'2026-10-22',elig:'Any stream, 1st to final year',skills:['SEO','Content Writing','Social Media','Analytics']},
+ {id:'j7',co:'Sahyadri Bank Tech',role:'Software Engineer Trainee',type:'Job',loc:'Kochi',int:'2026-11-14',dl:'2026-11-03',elig:'B.E/B.Tech, no active backlogs',skills:['Java','SQL','DSA','Git','REST APIs']},
+ {id:'j8',co:'GreenGrid Energy',role:'Business Analyst Intern',type:'Internship',loc:'Delhi',int:'2026-11-08',dl:'2026-10-31',elig:'Final year or recent graduate',skills:['Excel','SQL','Data Visualization','Requirement Analysis']}
+];
+const EVENTS=[
+ {t:'Campus Hackathon: Build for Bharat',k:'Hackathon',d:'2026-10-24',w:'Online',tags:['Git','JavaScript','Python']},
+ {t:'SQL in 3 Hours Workshop',k:'Workshop',d:'2026-10-18',w:'Online',tags:['SQL','Data Visualization']},
+ {t:'Spring Boot Summer Internship Drive',k:'Internship',d:'2026-11-01',w:'Bengaluru',tags:['Java','Spring Boot','REST APIs']},
+ {t:'Placement Readiness Bootcamp',k:'Training',d:'2026-10-20',w:'Campus',tags:['DSA','Problem Solving']},
+ {t:'Women in Tech Career Fair',k:'Career Event',d:'2026-11-07',w:'Hyderabad',tags:['Java','Python','SQL']},
+ {t:'Open Source Weekend with Git',k:'Workshop',d:'2026-10-25',w:'Online',tags:['Git']},
+ {t:'Cyber Defence CTF',k:'Hackathon',d:'2026-11-14',w:'Online',tags:['Networking','Linux','Cryptography']},
+ {t:'Design Sprint for Beginners',k:'Workshop',d:'2026-10-27',w:'Online',tags:['Figma','Prototyping','User Research']},
+ {t:'Digital Marketing Internship Fair',k:'Career Event',d:'2026-10-29',w:'Mumbai',tags:['SEO','Social Media','Analytics']}
+];
+const MENTORS=[
+ {id:'m1',n:'Dr. Meera Nair',r:'Professor, Computer Science',x:['DSA','Java','Project review'],a:'Teacher'},
+ {id:'m2',n:'Arjun Rao',r:'Senior Engineer, fintech company',x:['Spring Boot','REST APIs','Mock interviews'],a:'Industry mentor'},
+ {id:'m3',n:'Sana Qureshi',r:'Data Analyst, alumna 2022',x:['SQL','Python','Resume'],a:'Alumni'},
+ {id:'m4',n:'Prakash Iyer',r:'Career advisor, placement cell',x:['Roadmaps','HR interviews','Communication'],a:'Career advisor'},
+ {id:'m5',n:'Lakshmi Menon',r:'UX Lead, product studio',x:['Figma','Portfolio','User Research'],a:'Industry mentor'}
+];
+const CANDS=[
+ {n:'Ananya S.',c:'NIT Calicut',skills:['Java','SQL','DSA','Git','Spring Boot','REST APIs'],ver:['Java','SQL','DSA'],pr:4,rd:84},
+ {n:'Rohit K.',c:'VIT Vellore',skills:['Java','SQL','Git','DSA'],ver:['Java'],pr:2,rd:66},
+ {n:'Fatima A.',c:'Anna University',skills:['SQL','Excel','Python','Data Visualization','Statistics','Power BI'],ver:['SQL','Python','Excel'],pr:3,rd:81},
+ {n:'Vikram P.',c:'PES University',skills:['HTML/CSS','JavaScript','Figma','Git'],ver:['JavaScript','HTML/CSS'],pr:5,rd:77},
+ {n:'Divya R.',c:'SRM Institute',skills:['Java','SQL','REST APIs','Git','Spring Boot'],ver:['SQL'],pr:3,rd:72},
+ {n:'Imran H.',c:'Osmania University',skills:['Networking','Linux','Python','Cybersecurity Basics'],ver:['Python'],pr:2,rd:63},
+ {n:'Neha T.',c:'Christ University',skills:['SEO','Content Writing','Social Media','Analytics','Canva'],ver:[],pr:3,rd:69}
+];
+const BANK={
+ 'Java':[['Which keyword stops a class from being subclassed?',['final','static','abstract','private'],0],['Which collection stores only unique elements?',['ArrayList','HashSet','LinkedList','Vector'],1],['Which is the entry point of a Java program?',['public static void main(String[] args)','void main()','public void run()','static int main()'],0]],
+ 'SQL':[['Which clause filters rows after GROUP BY?',['WHERE','HAVING','ORDER BY','LIMIT'],1],['Which JOIN keeps every row of the left table?',['INNER JOIN','LEFT JOIN','CROSS JOIN','SELF JOIN'],1],['Which command removes all rows but keeps the table?',['DROP','DELETE TABLE','TRUNCATE','REMOVE'],2]],
+ 'DSA':[['Time complexity of binary search?',['O(n)','O(log n)','O(n log n)','O(1)'],1],['Which structure follows LIFO?',['Queue','Stack','Heap','Tree'],1],['Which sort has O(n log n) in the worst case?',['Bubble sort','Quick sort','Merge sort','Insertion sort'],2]],
+ 'Git':[['Which command creates and switches to a new branch?',['git branch -d x','git checkout -b x','git merge x','git clone x'],1],['Which command sends local commits to a remote?',['git pull','git fetch','git push','git stash'],2],['What does git clone do?',['Copies a remote repository locally','Deletes a repository','Merges two branches','Reverts a commit'],0]],
+ 'Python':[['Which of these is mutable?',['tuple','str','list','int'],2],['What does len([1,2,3]) return?',['2','3','4','Error'],1],['Which keyword defines a function?',['func','def','function','fn'],1]],
+ 'HTML/CSS':[['Which CSS property changes text colour?',['font-color','color','text-color','fg'],1],['Which element is the semantic choice for navigation links?',['div','nav','span','b'],1],['Which technique makes a layout respond to screen width?',['Media queries','alert()','Fixed pixel widths only','iframes'],0]],
+ 'JavaScript':[['Which keyword declares a block-scoped variable?',['var','let','int','dim'],1],['What does === compare?',['Value only','Value and type','Reference only','Nothing'],1],['Which method adds an item to the end of an array?',['push','pop','shift','slice'],0]],
+ 'Excel':[['Which function looks up a value in a table column?',['VLOOKUP','SUMIF','CONCAT','ROUND'],0],['Which feature summarises large data quickly?',['Pivot Table','Spell check','Freeze panes','Page layout'],0],['Which formula adds cells A1 to A5?',['=SUM(A1:A5)','=ADD(A1:A5)','=TOTAL(A1:A5)','=A1+A5'],0]]
+};
+const SOFT=[
+ ['Communication','A teammate delivered the wrong work because they misread your instructions. What do you do?',[['Tell them it was their mistake',1],['Quietly redo it yourself',2],['Clarify what was unclear, restate the goal in writing and agree the next steps',4],['Ask the manager to deal with it',2]]],
+ ['Confidence','You are asked to present your project to 40 people tomorrow.',[['Say someone else is better suited',1],['Read the slides word for word',2],['Rehearse once, present, and accept that you may stumble',4],['Skip preparing and improvise',2]]],
+ ['Teamwork','Your group is behind schedule and one member has gone silent.',[['Do their part yourself',2],['Ignore it',1],['Ask privately what is blocking them and redistribute tasks',4],['Complain in the group chat',1]]],
+ ['Leadership','Your team disagrees on which approach to take.',[['Pick your own idea',2],['List pros and cons together, set a deadline, decide as a group',4],['Wait for someone else to decide',1],['Take a vote without discussion',3]]],
+ ['Problem-solving','Your app crashes ten minutes before a demo.',[['Restart and hope',1],['Check the error log, isolate the last change, roll back and re-test',4],['Blame the laptop',1],['Cancel the demo',2]]],
+ ['Interview behaviour','The interviewer asks something you do not know.',[['Make up an answer',1],['Stay silent',1],['Say you are unsure, share related knowledge and explain how you would find out',4],['Change the topic',2]]]
+];
+const MOCK={
+ HR:[['Tell me about yourself.',['education','skills','project','goal','interested']],['Why do you want this role?',['learn','company','skills','contribute','growth']],['What are your strengths and weaknesses?',['strength','weakness','improve','example','learning']]],
+ Technical:[['Explain the difference between an array and a linked list.',['memory','index','insertion','contiguous','pointer']],['What is a REST API?',['http','get','post','stateless','resource','json']],['Explain primary key and foreign key.',['unique','table','reference','relationship','null']]],
+ Behavioural:[['Describe a time you led a team project.',[]],['Tell me about a time you failed and what you learned.',[]],['How do you handle a conflict in a team?',[]]],
+ Aptitude:[['A train 120 m long passes a pole in 6 seconds. What is its speed in km/h?',[],'72'],['What comes next: 2, 6, 12, 20, ?',[],'30'],['5 workers finish a job in 12 days. How many days will 10 workers take?',[],'6']],
+ Coding:[['Describe the logic to reverse a string without a built-in reverse function.',['loop','index','swap','pointer','length','empty']],['How would you check whether a number is prime?',['sqrt','divisor','loop','modulo','1']],['How would you find the largest element in an array?',['loop','max','compare','initialise','initialize','o(n)']]]
+};
+const STAGES=['Saved','Applied','Assessment','Interview','Final Round','Selected','Rejected'];
+const FREE=['freeCodeCamp','NPTEL','Khan Academy','YouTube'],PAID=['Coursera','Udemy','Udacity'];
+const COURSE_EMOJI={'Java':'☕','SQL':'🗄️','Python':'🐍','Git':'🔀','DSA':'🧩','Excel':'📊','HTML/CSS':'🌐','JavaScript':'✨','Figma':'🎨','Networking':'🌐','Linux':'🐧','Power BI':'📈','Canva':'🖌️','SEO':'🔍','Prototyping':'📐','Cryptography':'🔐','Statistics':'📉','User Research':'🧪','Data Visualization':'📊','REST APIs':'🔗','Spring Boot':'🌱','Requirement Analysis':'📋','Social Media':'📱','Analytics':'📉','Content Writing':'✍️'};
+const coursesFor=s=>{const h=[...s].reduce((a,c)=>a+c.charCodeAt(0),0);return[
+ {id:s+'-f',skill:s,type:'Free',title:s+' for Beginners',prov:FREE[h%4],level:'Beginner',dur:(2+h%5)+' weeks',cert:h%2?'Certificate on completion':'No certificate',rating:(4.3+(h%6)/10).toFixed(1)},
+ {id:s+'-p',skill:s,type:'Paid',title:s+' Professional Certificate',prov:PAID[h%3],level:'Intermediate',dur:(6+h%6)+' weeks',cert:'Industry certificate',rating:(4.4+(h%5)/10).toFixed(1),price:'₹'+(499+(h%8)*300)}]};
+
+/* ═══ STATE ═══ */
+const def=()=>({ui:{role:'student',view:'dash'},name:'',role:'',dream:'',skills:[],verified:{},soft:null,mock:{},courses:{},tracker:{},
+ links:{linkedin:'',github:'',leetcode:'',site:''},resume:'',projects:[],certs:[],ach:[],intern:'',nlpText:'',
+ customJobs:[],requests:[],shortlist:{},interviews:{},notices:[],empJob:'',company:'',draft:[]});
+let S=def();
+function makeAccountState(saved,user){
+  const base=def(),data=saved&&typeof saved==='object'?saved:{};
+  const appRole=['student','employer','mentor'].includes(data.ui?.role)?data.ui.role:(user.role||'student');
+  const state={...base,...data,
+    ui:{...base.ui,...(data.ui||{}),role:appRole},
+    verified:{...(data.verified||{})},mock:{...(data.mock||{})},courses:{...(data.courses||{})},tracker:{...(data.tracker||{})},
+    links:{...base.links,...(data.links||{})},projects:Array.isArray(data.projects)?data.projects:[],certs:Array.isArray(data.certs)?data.certs:[],
+    ach:Array.isArray(data.ach)?data.ach:[],customJobs:Array.isArray(data.customJobs)?data.customJobs:[],requests:Array.isArray(data.requests)?data.requests:[],
+    shortlist:{...(data.shortlist||{})},interviews:{...(data.interviews||{})},notices:Array.isArray(data.notices)?data.notices:[],draft:Array.isArray(data.draft)?data.draft:[]
+  };
+  state.name=(user.name||'').trim().split(/\s+/)[0]||'';
+  state.role=Object.prototype.hasOwnProperty.call(ROLES,data.role)?data.role:'';
+  state.dream=typeof data.dream==='string'?data.dream:'';
+  state.company=typeof data.company==='string'?data.company:'';
+  if(!data.company)state.company=user.college_or_company||user.college||'';
+  if(!NAV[state.ui.role]?.some(item=>item[0]===state.ui.view))state.ui.view=NAV[state.ui.role]?.[0]?.[0]||'dash';
+  return state;
+}
+const save=()=>{
+  if(!activeSession?.token)return;
+  clearTimeout(saveTimer);
+  const token=activeSession.token;
+  const snapshot=JSON.parse(JSON.stringify(S));
+  saveTimer=setTimeout(()=>profileRequest(token,'PUT',snapshot).catch(()=>{
+    if(activeSession?.token===token)toast('Could not save your changes. Check the connection and try again.');
+  }),180);
+};
+function flushProfileSave(){
+  if(!activeSession?.token)return;
+  clearTimeout(saveTimer);
+  fetch(API_BASE+'/api/profile/me',{method:'PUT',keepalive:true,headers:{'Content-Type':'application/json','Authorization':'Bearer '+activeSession.token},body:JSON.stringify({state:S})}).catch(()=>{});
+}
+window.addEventListener('pagehide',flushProfileSave);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flushProfileSave()});
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const allJobs=()=>[...JOBS,...S.customJobs];
+const jobById=id=>allJobs().find(j=>j.id===id);
+const fmt=d=>{try{return new Date(d+'T00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}catch(e){return d}};
+let toastT;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),2400)};
+
+/* ═══ SCORING ═══ */
+function matchScore(skills,ver,projects,req){
+  if(!req.length)return{pct:0,miss:[]};
+  const have=req.filter(s=>skills.includes(s)),miss=req.filter(s=>!skills.includes(s));
+  return{pct:Math.round(85*have.length/req.length+5*req.filter(s=>ver.includes(s)).length/req.length+10*Math.min(projects,3)/3),miss};
+}
+const myMatch=req=>matchScore(S.skills,Object.keys(S.verified),S.projects.length,req);
+const roleReq=()=>(ROLES[S.role]||ROLES['Software Developer']).tech;
+const softAvg=()=>S.soft?Math.round(Object.values(S.soft).reduce((a,b)=>a+b,0)/6):0;
+function portfolio(){
+  const L=S.links,pts=[];
+  pts.push(['Resume uploaded',20,S.resume?20:0],['LinkedIn',10,L.linkedin?10:0],['GitHub',15,L.github?15:0],['LeetCode',5,L.leetcode?5:0],['Portfolio site',5,L.site?5:0],
+   ['3+ projects',20,Math.round(20*Math.min(S.projects.length,3)/3)],['2+ certificates',10,Math.round(10*Math.min(S.certs.length,2)/2)],['Achievement listed',5,S.ach.length?5:0],['Internship experience',10,S.intern?10:0]);
+  const total=pts.reduce((a,p)=>a+p[2],0);
+  const req=roleReq().map(s=>s.toLowerCase()),techs=S.projects.flatMap(p=>p.tech.split(',').map(x=>x.trim().toLowerCase())).filter(Boolean);
+  return{pts,total,rel:techs.length?Math.round(100*techs.filter(t=>req.includes(t)).length/techs.length):0};
+}
+function readiness(){
+  const req=roleReq(),m=myMatch(req).pct;
+  const tech=req.filter(s=>S.skills.includes(s)).length/req.length;
+  const ver=Object.keys(S.verified).filter(s=>req.includes(s)).length/req.length;
+  const iv=['HR','Technical','Behavioural','Coding'].map(k=>S.mock[k]).filter(v=>v!=null);
+  const ivs=iv.length?iv.reduce((a,b)=>a+b,0)/iv.length/100:0;
+  const gap=req.filter(s=>!S.skills.includes(s)),gc=gap.flatMap(s=>coursesFor(s));
+  const cp=gap.length?gc.filter(c=>S.courses[c.id]==='done').length/gap.length:1;
+  const parts=[['Technical skills',25,tech,'technical skills for '+S.role],['Skill verification',15,ver,'skill verification tests'],['Mock interviews',15,ivs,'mock interviews'],['Communication',15,softAvg()/100,'soft skills'],
+   ['Projects',10,Math.min(S.projects.length,3)/3,'projects'],['Resume & portfolio',10,portfolio().total/100,'portfolio & resume'],['Course progress',10,Math.min(cp,1),'recommended courses']];
+  const score=Math.round(parts.reduce((a,p)=>a+p[1]*p[2],0));
+  const weak=[...parts].sort((a,b)=>(b[1]*(1-b[2]))-(a[1]*(1-a[2]))).slice(0,2).map(p=>p[3]);
+  return{score,parts,weak,m};
+}
+const band=v=>v>=75?'good':v>=50?'warn':'bad';
+
+/* ═══ BACKEND API & REALTIME PROCTOR / VOICE ═══ */
+const API_BASE=window.location.protocol.startsWith('http')?'':'http://127.0.0.1:8001';
+async function apiCall(path,opts={}){
+  try{
+    const r=await fetch(API_BASE+path,{headers:{'Content-Type':'application/json',...(opts.headers||{})},...opts});
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    return await r.json();
+  }catch(e){return null;}
+}
+async function authRequest(path,payload){
+  const response=await fetch(API_BASE+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+  let body={};
+  try{body=await response.json()}catch(e){}
+  if(!response.ok)throw new Error(typeof body.detail==='string'?body.detail:'Could not reach the account service. Try again.');
+  return body;
+}
+async function profileRequest(token,method='GET',state){
+  const options={method,headers:{'Content-Type':'application/json','Authorization':'Bearer '+token}};
+  if(state!==undefined)options.body=JSON.stringify({state});
+  const response=await fetch(API_BASE+'/api/profile/me',options);
+  let body={};
+  try{body=await response.json()}catch(e){}
+  if(!response.ok)throw new Error(typeof body.detail==='string'?body.detail:'Could not load or save your account profile.');
+  return body;
+}
+
+let classicalMlState={key:'',loading:false,result:null};
+function classicalMlFeatures(){
+  const req=roleReq(),gap=req.filter(s=>!S.skills.includes(s));
+  const interviewScores=Object.values(S.mock).filter(v=>Number.isFinite(v));
+  const recommended=gap.flatMap(s=>coursesFor(s));
+  const completed=gap.length?recommended.filter(c=>S.courses[c.id]==='done').length/gap.length:1;
+  return{
+    tech_skill_ratio:req.filter(s=>S.skills.includes(s)).length/Math.max(req.length,1),
+    verified_ratio:Object.keys(S.verified).filter(s=>req.includes(s)).length/Math.max(req.length,1),
+    mock_interview_score:interviewScores.length?interviewScores.reduce((a,b)=>a+b,0)/interviewScores.length:0,
+    soft_skill_score:softAvg(),
+    projects_count:S.projects.length,
+    portfolio_score:portfolio().total,
+    course_progress:Math.min(1,completed)
+  };
+}
+function requestClassicalMl(){
+  const features=classicalMlFeatures(),key=JSON.stringify(features);
+  if(classicalMlState.key===key)return;
+  classicalMlState={key,loading:true,result:null};
+  apiCall('/api/ml/readiness',{method:'POST',body:JSON.stringify(features)}).then(result=>{
+    if(classicalMlState.key!==key)return;
+    classicalMlState={key,loading:false,result};
+    if(S.ui.view==='dash')render();
+  });
+}
+function classicalMlCard(){
+  requestClassicalMl();
+  const result=classicalMlState.result;
+  if(!result)return `<div class="card stack"><h3>Classical ML readiness models</h3><p class="small muted">${classicalMlState.loading?'Running Ridge regression, Logistic regression, and K-Means on this profile…':'Prediction unavailable.'}</p><button class="btn ghost sm" data-act="refreshMl">Update prediction</button></div>`;
+  const metrics=result.model_metrics||{};
+  return `<div class="card stack"><div class="row sb"><h3>Classical ML readiness models</h3><span class="tag">CSV-trained</span></div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+      <div><b>Ridge regression</b><p class="small muted">Readiness: ${result.predicted_readiness_score}/100</p></div>
+      <div><b>Logistic regression</b><p class="small muted">Placement probability: ${result.placement_probability}%</p></div>
+      <div><b>K-Means</b><p class="small muted">Profile group: ${esc(result.cluster_segment)}</p></div>
+    </div><p class="small muted">Evaluation on the included demo data: regression R² ${metrics.regression_r2}; classification accuracy ${metrics.classification_accuracy}. These synthetic-data metrics are not real-world accuracy.</p>
+  </div>`;
+}
+
+let nlpLabState={text:'',loading:false,result:null};
+async function runNlpLab(){
+  const currentText=nlpLabState.text.trim();
+  if(!currentText){toast('Enter some text to analyze');return;}
+  nlpLabState={...nlpLabState,loading:true,result:null};
+  render();
+  const reqSkills=roleReq();
+  const result=await apiCall('/api/nlp/analyze-text',{method:'POST',body:JSON.stringify({text:currentText,comparison_text:S.role+' '+reqSkills.join(' '),required_skills:reqSkills})});
+  nlpLabState={...nlpLabState,loading:false,result};
+  if(S.ui.view==='nlp')render();
+}
+
+/* ═══ VIEWS ═══ */
+const NAV={
+ student:[['dash','Dashboard'],['analytics','Unemployment Analytics'],['analyzer','Skill Analyzer'],['courses','Courses'],['soft','Soft-Skill Test'],['jobs','Job Matching'],['events','Events'],['portfolio','Portfolio'],['mock','Mock Interviews'],['roadmap','Roadmap'],['verify','Skill Verify'],['tracker','App Tracker'],['mentors','Mentors'],['training','Training'],['nlp','NLP Text Lab'],['arch','Architecture']],
+ employer:[['ejobs','Post Jobs'],['ecand','Candidates'],['market','Market Analytics'],['arch','Architecture']],
+ mentor:[['mhome','Mentee Requests'],['arch','Architecture']]
+};
+const V={};
+const head=(t,p)=>`<div class="head"><h2>${t}</h2><p class="muted">${p}</p></div>`;
+const tags=(arr,have)=>arr.map(s=>`<span class="tag ${have?(have.includes(s)?'ok':'miss'):''}">${esc(s)}</span>`).join(' ');
+const go=(v,l)=>`<button class="btn ghost sm" data-act="nav" data-v="${v}">${l}</button>`;
+
+V.setup=()=>{
+  const student=activeSession?.role==='student';
+  return head('Set up your personal profile',`Welcome, ${esc(S.name)}. These details are saved only for ${esc(activeSession?.email||'this account')} and will be here next time you sign in.`)+
+  `<div class="card stack"><h3>${student?'Your career goal':'Your organization'}</h3>
+    ${student?`<label>Target career role<select data-sel="role" required><option value="" ${!S.role?'selected':''}>Choose your target role</option>${Object.keys(ROLES).map(k=>`<option value="${esc(k)}" ${k===S.role?'selected':''}>${esc(k)}</option>`).join('')}</select></label>
+      <label>Dream company<input data-bind="dream" value="${esc(S.dream)}" placeholder="Enter the company you want to work for" autocomplete="organization" required></label>
+      <p class="small muted">Your role and company personalize your dashboard, skill suggestions, and roadmap. You can update them later in Skill Analyzer.</p>`:
+      `<label>${activeSession?.role==='employer'?'Company name':'Organization or area of expertise'}<input data-bind="company" value="${esc(S.company)}" placeholder="Enter a name" autocomplete="organization"></label>
+      <p class="small muted">This information is stored with this account and can be changed later.</p>`}
+    <button class="btn" data-act="completeSetup">Save details and continue</button>
+  </div>`;
+};
+
+V.nlp=()=>{
+  const r=nlpLabState.result;
+  const chips=arr=>arr?.length?arr.map(x=>`<span class="tag">${esc(x)}</span>`).join(' '):'<span class="small muted">None found</span>';
+  return head('NLP Text Lab','Inspect the text-processing steps used for resume and interview analysis.')+
+  `<div class="card stack"><p class="small muted">Text is sent to this project’s backend for analysis. The NLP corpus in <code>data/nlp_training_dataset.csv</code> contains synthetic example text.</p>
+   <label for="nlpText">Text to analyze</label><textarea id="nlpText" data-nlp-input="1" style="min-height:170px" placeholder="Paste a resume section, project summary, or interview answer.">${esc(nlpLabState.text)}</textarea>
+   <div class="row"><button class="btn" data-act="analyzeNlp" ${nlpLabState.loading?'disabled':''}>${nlpLabState.loading?'Analyzing…':'Analyze text'}</button><span class="small muted">Comparison target: ${esc(S.role)} skills</span></div></div>
+   ${r?`<div class="card stack"><div class="row sb"><h3>Corpus-backed NLP results</h3><span class="tag">${r.corpus_documents} CSV examples</span></div>
+     <div class="grid2"><div><b>Normalization</b><p class="small">${esc(r.normalized_text)}</p></div><div><b>Sentence count</b><p class="small">${r.sentence_count}</p></div></div>
+     <div><b>Tokens</b><div class="row">${chips(r.tokens)}</div></div>
+     <div><b>Stopwords removed</b><div class="row">${chips(r.stopwords_removed)}</div></div>
+     <div><b>Porter stems</b><div class="row">${chips(r.stemmed_tokens)}</div></div>
+     <div><b>Bigram phrases</b><div class="row">${chips(r.bigrams)}</div></div>
+     <div><b>Top corpus TF-IDF terms</b><div class="row">${chips(r.top_tfidf_terms)}</div></div>
+     <div class="grid2"><div><b>Skills found</b><div class="row">${chips(r.matched_required_skills)}</div></div><div><b>Skills to add</b><div class="row">${chips(r.missing_required_skills)}</div></div></div>
+     <p><b>TF-IDF cosine similarity to role:</b> ${r.comparison_similarity===null?'No comparison':Math.round(r.comparison_similarity*100)+'%'}</p>
+     <p class="small muted">Pipeline: ${esc((r.pipeline||[]).join(' → '))}</p></div>`:''}`;
+};
+
+/* DASHBOARD — Alvance-style layout */
+V.dash=()=>{
+  const profileHasData=Boolean(S.skills.length||S.projects.length||S.resume||S.soft||Object.keys(S.mock).length||Object.keys(S.verified).length);
+  const r=readiness(),C=2*Math.PI*54,off=C*(1-r.score/100);
+  const req=roleReq();
+  const skillPct={Design:Math.round(100*req.filter(s=>S.skills.includes(s)).length/req.length),
+    Management:softAvg(),Software:Math.round(100*Object.keys(S.verified).length/Math.max(SKILLS.length,1))};
+  const jFeeds=allJobs().slice(0,3);
+  const coursesDone=Object.values(S.courses).filter(v=>v==='done').length;
+  return `
+  <div class="head"><h2>Welcome, ${esc(S.name)} 👋</h2><p class="muted">Account: ${esc(activeSession?.email||'')} · ${S.role?`Targeting <b>${esc(S.role)}</b>${S.dream?` at <b>${esc(S.dream)}</b>`:''}`:'Choose a target role and add your own skills to personalize this dashboard.'}</p></div>
+  ${S.notices.length?`<div class="card hi-card row sb"><span>🔔 ${esc(S.notices[S.notices.length-1])}</span><button class="btn ghost sm" data-act="clearNotices">Dismiss</button></div>`:''}
+
+  <!-- Stat strip -->
+  <div class="stat-strip">
+    <div class="stat-box">
+      <div class="row sb small muted" style="margin-bottom:6px"><span>Courses completed</span><button class="btn ghost sm" data-act="nav" data-v="courses" style="font-size:.72rem;padding:3px 8px">Details</button></div>
+      <div class="stat-num">${coursesDone}</div>
+      <div class="small muted">marked done in your account</div>
+    </div>
+    <div class="stat-box">
+      <div class="small muted" style="margin-bottom:6px">Skill Tracker</div>
+      <div class="stack" style="gap:8px">
+        <div class="skill-track-row"><span>Technical</span><div class="bar"><b style="width:${skillPct.Design}%"></b></div><span>${skillPct.Design}%</span></div>
+        <div class="skill-track-row"><span>Soft Skills</span><div class="bar warn"><b style="width:${skillPct.Management}%"></b></div><span>${S.soft?skillPct.Management+'%':'—'}</span></div>
+        <div class="skill-track-row"><span>Verified</span><div class="bar good"><b style="width:${skillPct.Software}%"></b></div><span>${skillPct.Software}%</span></div>
+      </div>
+      <div style="margin-top:8px">${go('verify','+ view 5 more skills')}</div>
+    </div>
+    ${profileHasData?`<div class="stat-box" style="display:flex;align-items:center;gap:14px">
+      <svg class="ring" viewBox="0 0 150 150" role="img" aria-label="Readiness ${r.score}"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#5c5ff3"/><stop offset="100%" stop-color="#ec4899"/></linearGradient></defs>
+        <circle cx="75" cy="75" r="54" fill="none" stroke="var(--line)" stroke-width="12"/>
+        <circle cx="75" cy="75" r="54" fill="none" stroke="url(#rg)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}" transform="rotate(-90 75 75)"/>
+        <text x="75" y="82" text-anchor="middle" font-family="var(--f)" font-size="26" font-weight="800" fill="var(--ink)">${r.score}</text>
+      </svg>
+      <div class="stack" style="gap:4px"><h3>Job Readiness</h3><p class="small muted">Score out of 100</p><p class="small"><b>${r.weak.length?'Improve '+r.weak[0]:''}</b></p>${go('roadmap','See roadmap')}</div>
+    </div>`:`<div class="stat-box stack"><h3>Job Readiness</h3><p class="small muted">Add your target role and profile details to get a personal estimate.</p>${go('analyzer','Set up profile')}</div>`}
+    <div class="stat-box">
+      <div class="small muted" style="margin-bottom:6px">Applications tracked</div>
+      <div class="stat-num">${Object.keys(S.tracker).length}</div>
+      <div class="small muted">saved in your account</div>
+    </div>
+  </div>
+
+  ${profileHasData?classicalMlCard():`<div class="card stack"><h3>Personal ML predictions</h3><p class="small muted">These models will use your profile after you choose a role and add your own details.</p>${go('analyzer','Complete your profile')}</div>`}
+
+  <!-- Middle row: Job Feed + Mock Interview + Upload CV -->
+  <div class="grid" style="grid-template-columns:1fr 1fr 1fr">
+    <div class="jf-card">
+      <div class="jf-co">Shared example listings · not account data</div>
+      ${jFeeds.map(j=>`<div style="background:rgba(255,255,255,.08);border-radius:10px;padding:12px;margin-bottom:8px">
+        <div class="row" style="gap:8px;margin-bottom:4px">
+          <div style="width:28px;height:28px;background:#fff;border-radius:7px;display:grid;place-items:center;font-size:1rem;flex:none">🏢</div>
+          <div>
+            <div class="jf-role" style="font-size:.9rem">${esc(j.role)}</div>
+            <div class="jf-co">${esc(j.co)}</div>
+          </div>
+        </div>
+        <div class="jf-pay">📍 ${esc(j.loc)}</div>
+        <button class="jf-btn" data-act="apply" data-id="${j.id}">Tap to apply →</button>
+      </div>`).join('')}
+    </div>
+    <div class="card stack">
+      <div class="row sb">
+        <div class="row" style="gap:6px">
+          <div class="ava" style="width:36px;height:36px;font-size:.9rem">🎤</div>
+          <span class="offer-pill">OFFER</span>
+        </div>
+      </div>
+      <h3>Try our Mock Interview tool</h3>
+      <p class="small muted">Practice to handle interviews with no stress.</p>
+      <div>${go('mock','Schedule →')}</div>
+    </div>
+    <div class="card stack">
+      <h3>Upload your CV</h3>
+      <p class="small muted">We will review it and provide recommendations.</p>
+      <label style="border:2px dashed var(--line);border-radius:10px;padding:20px;text-align:center;cursor:pointer;transition:.12s" onmouseenter="this.style.borderColor='var(--accent)'" onmouseleave="this.style.borderColor='var(--line)'">
+        <div style="font-size:2rem;margin-bottom:6px">📁</div>
+        <span class="small muted">Drag & drop file here</span>
+        <input type="file" accept=".pdf,.doc,.docx" id="resumeIn" hidden>
+      </label>
+      ${S.resume?`<div class="tag good">✓ ${esc(S.resume)}</div>`:''}
+    </div>
+  </div>
+
+  <!-- Course Recommendations -->
+  <div class="row sb"><h3>Course Recommendations</h3>${go('courses','View all')}</div>
+  <div class="grid">
+    ${roleReq().filter(s=>!S.skills.includes(s)).slice(0,3).map((s,i)=>{
+      const cols=['linear-gradient(135deg,#ff9a9e,#fecfef)','linear-gradient(135deg,#a18cd1,#fbc2eb)','linear-gradient(135deg,#ffecd2,#fcb69f)'];
+      const c=coursesFor(s)[0];
+      return`<div class="card stack">
+        <div class="course-thumb" style="background:${cols[i%3]}">${COURSE_EMOJI[s]||'📚'}</div>
+        <div><h3>${esc(s)}</h3><p class="small muted">${esc(c.prov)} · ${c.level}</p></div>
+        <div class="row"><span class="tag">#${esc(s.toLowerCase().replace(/\//g,''))}</span><span class="tag pink">#${c.level.toLowerCase()}</span></div>
+        <button class="btn sm" data-act="course" data-id="${esc(c.id)}" data-v="in-progress">Start course</button>
+      </div>`;
+    }).join('')}
+  </div>
+
+  <!-- Community -->
+  <div class="card row sb">
+    <div>
+      <div class="stat-num" style="font-size:1.6rem">Your network</div>
+      <div class="small muted">Build your career community</div>
+    </div>
+    <div class="community-box">
+      <div class="ava-row">
+        ${['A','B','C','D'].map(l=>`<div class="ava" style="width:30px;height:30px;font-size:.7rem">${l}</div>`).join('')}
+      </div>
+      <button class="btn sm">Join Community</button>
+    </div>
+  </div>`;
+};
+
+/* SKILL ANALYZER */
+V.analyzer=()=>{
+  const R=ROLES[S.role]||null,req=R?.tech||[],m=myMatch(req);
+  return head('Career Field & Skill Analyzer','Pick a role, mark your skills, and see what\'s missing.')+
+  `<div class="card stack"><h3>Target role</h3>
+   <label>Role<select data-sel="role"><option value="" ${!S.role?'selected':''}>Choose a career role</option>${Object.keys(ROLES).map(k=>`<option ${k===S.role?'selected':''}>${k}</option>`).join('')}</select></label>
+   <label>Dream company<input type="text" data-bind="dream" value="${esc(S.dream)}"></label></div>
+   ${R?`
+   <div class="card stack"><h3>Technical skills</h3>
+   <div class="row">${req.map(s=>`<button class="chip" aria-pressed="${S.skills.includes(s)}" data-act="skill" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div>
+   <div class="row sb small"><span class="muted">Match: <b class="${band(m.pct)==='good'?'':'muted'}">${m.pct}%</b></span>${m.miss.length?`<span class="muted">Missing: ${tags(m.miss)}</span>`:''}</div>
+   <div class="bar ${band(m.pct)}"><b style="width:${m.pct}%"></b></div></div>
+   <div class="card stack"><h3>What employers also look for</h3>
+   <div class="row">${R.soft.map(s=>`<span class="tag pink">${esc(s)}</span>`).join('')}</div>
+   <p class="small muted">Eligibility: ${esc(R.elig)} · Level: ${esc(R.level)}</p></div>`:`<div class="card muted">Choose a target role to see its skills and career requirements.</div>`}`;
+};
+
+/* COURSES */
+V.courses=()=>{
+  if(!S.role)return head('Courses','Choose a career role to see relevant courses.')+`<div class="card stack"><p class="muted">Course suggestions are matched to the role you select and the skills you mark.</p>${go('analyzer','Choose your target role')}</div>`;
+  const gap=roleReq().filter(s=>!S.skills.includes(s));
+  const all=gap.length?gap.flatMap(coursesFor):SKILLS.slice(0,6).flatMap(coursesFor);
+  return head('Courses','Free and paid courses matched to your skill gaps.')+
+  `<div class="grid">${all.map(c=>`<div class="card stack">
+    <div class="course-thumb" style="background:${c.type==='Free'?'linear-gradient(135deg,#d4fc79,#96e6a1)':'linear-gradient(135deg,#a1c4fd,#c2e9fb)'}">${COURSE_EMOJI[c.skill]||'📚'}</div>
+    <div class="row sb"><h3>${esc(c.title)}</h3><span class="tag ${c.type==='Free'?'good':'pink'}">${c.type}</span></div>
+    <p class="small muted">${esc(c.prov)} · ${c.level} · ${c.dur}</p>
+    <p class="small muted">${esc(c.cert)} · ⭐ ${c.rating}${c.price?` · ${c.price}`:''}</p>
+    <div><select data-course-id="${esc(c.id)}" aria-label="Update progress for ${esc(c.title)}">
+      <option value="">Not started</option><option value="in-progress" ${S.courses[c.id]==='in-progress'?'selected':''}>In progress</option>
+      <option value="done" ${S.courses[c.id]==='done'?'selected':''}>Done ✓</option>
+    </select></div>
+  </div>`).join('')}
+  ${gap.length===0?'<div class="card muted small">You have all required skills! Browse below for extra courses.</div>':''}`;
+};
+
+/* ═══ CAMERA PROCTOR & LOW-LATENCY VOICE ENGINE ═══ */
+let proctor={active:false,stream:null,timer:null,backendTick:0,warnings:0,lookingAway:false,status:'Camera off',missStreak:0};
+function playAlertBeep(){
+  try{
+    const ctx=new (window.AudioContext||window.webkitAudioContext)();
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.type='sine';o.frequency.value=880;g.gain.value=0.08;
+    o.connect(g);g.connect(ctx.destination);o.start();
+    setTimeout(()=>{o.stop();ctx.close();},180);
+  }catch(e){}
+}
+function updateProctorUI(){
+  const box=$('#proctorBox'),st=$('#proctorStatus'),wb=$('#proctorWarn'),wc=$('#proctorWarnCount');
+  if(!box)return;
+  box.classList.toggle('alert',proctor.lookingAway);
+  if(st){st.textContent=proctor.status;st.className='tag '+(proctor.lookingAway?'bad':proctor.active?'good':'');}
+  if(wb)wb.hidden=!proctor.lookingAway;
+  if(wc)wc.textContent=proctor.warnings;
+}
+function stopProctorCamera(){
+  proctor.active=false;
+  if(proctor.timer){clearInterval(proctor.timer);proctor.timer=null;}
+  if(proctor.stream){proctor.stream.getTracks().forEach(t=>t.stop());proctor.stream=null;}
+  proctor.lookingAway=false;proctor.missStreak=0;proctor.status='Camera off';
+  updateProctorUI();
+}
+async function startProctorCamera(sessionType='interview'){
+  if(proctor.active)return;
+  const vid=$('#proctorVideo');
+  if(!vid||!navigator.mediaDevices?.getUserMedia){toast('Camera API unavailable in this browser');return;}
+  try{
+    proctor.stream=await navigator.mediaDevices.getUserMedia({video:{width:320,height:240,facingMode:'user'},audio:false});
+    vid.srcObject=proctor.stream;
+    proctor.active=true;proctor.lookingAway=false;proctor.missStreak=0;proctor.status='Monitoring active';
+    updateProctorUI();
+    const canvas=document.createElement('canvas');canvas.width=160;canvas.height=120;
+    const ctx=canvas.getContext('2d',{willReadFrequently:true});
+    const fd=('FaceDetector' in window)?new window.FaceDetector({fastMode:true,maxDetectedFaces:1}):null;
+    proctor.timer=setInterval(async()=>{
+      if(!proctor.active||!$('#proctorVideo'))return stopProctorCamera();
+      const v=$('#proctorVideo');if(v.readyState<2)return;
+      ctx.drawImage(v,0,0,160,120);
+      let away=false,reason='Focused on screen';
+      if(fd){
+        try{
+          const faces=await fd.detect(v);
+          if(!faces.length){away=true;reason='No face visible — look at camera!';}
+          else{
+            const b=faces[0].boundingBox,cx=(b.x+b.width/2)/v.videoWidth,cy=(b.y+b.height/2)/v.videoHeight;
+            if(Math.abs(cx-0.5)>0.24||Math.abs(cy-0.5)>0.26){away=true;reason='Looking away detected — face center!';}
+          }
+        }catch(e){}
+      }else{
+        // Fast skin-tone centroid fallback
+        const d=ctx.getImageData(0,0,160,120).data;
+        let sx=0,sy=0,cnt=0;
+        for(let y=0;y<120;y+=3)for(let x=0;x<160;x+=3){
+          const i=(y*160+x)*4,r=d[i],g=d[i+1],b=d[i+2];
+          if(r>85&&g>40&&b>20&&r>g&&r>b&&(r-Math.min(g,b))>15){sx+=x;sy+=y;cnt++;}
+        }
+        if(cnt<45){away=true;reason='Face not detected — stay in frame!';}
+        else{
+          const cx=sx/cnt/160,cy=sy/cnt/120;
+          if(Math.abs(cx-0.5)>0.23||Math.abs(cy-0.5)>0.25){away=true;reason='Looking away detected — eyes on screen!';}
+        }
+      }
+      proctor.backendTick++;
+      if(proctor.backendTick%4===0){
+        const b64=canvas.toDataURL('image/jpeg',0.6);
+        const res=await apiCall('/api/vision/gaze',{method:'POST',body:JSON.stringify({user_id:S.name||'student',session_type:sessionType,image_b64:b64})});
+        if(res&&typeof res.looking_away==='boolean'){away=res.looking_away;if(away&&res.reason)reason=res.reason;}
+      }
+      if(away){
+        proctor.missStreak++;
+        if(proctor.missStreak>=2){
+          if(!proctor.lookingAway){proctor.warnings++;playAlertBeep();toast('Warning: '+reason);}
+          proctor.lookingAway=true;proctor.status=reason;
+        }
+      }else{
+        proctor.missStreak=0;proctor.lookingAway=false;proctor.status='Focused on screen';
+      }
+      updateProctorUI();
+    },650);
+  }catch(e){toast('Camera permission denied or unavailable');}
+}
+function proctorCard(sessionType){
+  return `<div class="proctor-box ${proctor.lookingAway?'alert':''}" id="proctorBox">
+    <div class="row sb" style="margin-bottom:8px"><b class="small">AI Camera Proctor</b><span id="proctorStatus" class="tag ${proctor.lookingAway?'bad':proctor.active?'good':''}">${esc(proctor.status)}</span></div>
+    <video id="proctorVideo" class="proctor-video" autoplay muted playsinline></video>
+    <div id="proctorWarn" class="proctor-warn" ${proctor.lookingAway?'':'hidden'}>Warning: Looking away detected! Keep eyes on screen.</div>
+    <div class="row sb" style="margin-top:8px">
+      <span class="small muted">Warnings: <b id="proctorWarnCount">${proctor.warnings}</b></span>
+      ${proctor.active?`<button class="btn ghost sm" onclick="stopProctorCamera()">Stop Cam</button>`:`<button class="btn sm" onclick="startProctorCamera('${sessionType}')">Start Cam</button>`}
+    </div>
+  </div>`;
+}
+
+let voiceState={listening:false,rec:null,autoSpeak:true};
+function speakLowLatency(text){
+  if(!('speechSynthesis' in window)||!text)return;
+  try{
+    window.speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(text);
+    u.rate=1.08;u.pitch=1.0;u.lang='en-US';
+    window.speechSynthesis.speak(u);
+  }catch(e){}
+}
+async function submitMockAnswer(ansText){
+  const q=MOCK[mi.type][mi.i];
+  // Low-latency evaluation: try backend NLP first with fast timeout, fallback locally
+  let evaluated=null;
+  try{
+    const ctrl=new AbortController();
+    const tid=setTimeout(()=>ctrl.abort(),900);
+    const r=await fetch(API_BASE+'/api/nlp/evaluate-answer',{
+      method:'POST',headers:{'Content-Type':'application/json'},signal:ctrl.signal,
+      body:JSON.stringify({question:q[0],answer:ansText,keywords:q[1]||[],expected_exact:q[2]||'',reference_answer:q[3]||''})
+    });
+    clearTimeout(tid);
+    if(r.ok)evaluated=await r.json();
+  }catch(e){}
+  if(!evaluated){
+    const local=feedback(mi.type,q,ansText);
+    evaluated={score:local.score,feedback:local.note,voice_reply:`You scored ${local.score} percent. ${local.note}`};
+  }
+  mi.res={score:evaluated.score,note:evaluated.feedback,voice_reply:evaluated.voice_reply,answer_accuracy:evaluated.answer_accuracy||null};
+  S.mock[mi.type]=Math.max(S.mock[mi.type]||0,mi.res.score);
+  if(voiceState.autoSpeak&&evaluated.voice_reply)speakLowLatency(evaluated.voice_reply);
+  render();
+}
+function toggleVoiceAnswer(){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){toast('Voice recognition requires Chrome or Edge');return;}
+  if(voiceState.listening&&voiceState.rec){voiceState.rec.stop();return;}
+  window.speechSynthesis?.cancel();
+  const rec=new SR();
+  rec.lang='en-US';rec.interimResults=true;rec.continuous=false;rec.maxAlternatives=1;
+  voiceState.rec=rec;voiceState.listening=true;
+  const vb=$('#voiceAnsBtn');if(vb){vb.classList.add('listening');vb.textContent='Listening... (Speak now)';}
+  let finalTxt='';
+  rec.onresult=e=>{
+    let interim='';
+    for(let i=e.resultIndex;i<e.results.length;i++){
+      if(e.results[i].isFinal)finalTxt+=e.results[i][0].transcript+' ';
+      else interim+=e.results[i][0].transcript;
+    }
+    const box=$('#ans');if(box)box.value=(finalTxt+interim).trim();
+  };
+  rec.onend=()=>{
+    voiceState.listening=false;
+    const vb2=$('#voiceAnsBtn');if(vb2){vb2.classList.remove('listening');vb2.textContent='Answer by Voice';}
+    const txt=($('#ans')?.value||finalTxt).trim();
+    if(txt)submitMockAnswer(txt);
+  };
+  rec.onerror=()=>{voiceState.listening=false;toast('Mic error — check microphone permission');};
+  rec.start();
+}
+
+/* SOFT SKILLS */
+let soft={i:0,a:[],run:0};
+V.soft=()=>{
+  if(!soft.run&&S.soft){
+    return head('Soft-Skill Assessment','Your results.')+
+    `<div class="grid">${Object.entries(S.soft).map(([k,v])=>`<div class="card stack"><h3>${k}</h3><div class="bar ${band(v)}"><b style="width:${v}%"></b></div><p class="mono small">${v}%</p></div>`).join('')}</div>
+     <div><button class="btn ghost sm" data-act="softStart">Retake test</button></div>`;
+  }
+  if(soft.run&&soft.i<6){
+    const q=SOFT[soft.i];
+    return head('Soft-Skill Assessment',`Question ${soft.i+1} of 6 · Camera proctoring enabled`)+
+    `<div class="proctor-grid">
+      <div class="card stack"><h3>${esc(q[1])}</h3><div class="stack">${q[2].map((o,i)=>`<button class="opt" data-act="softAns" data-i="${i}">${esc(o[0])}</button>`).join('')}</div></div>
+      ${proctorCard('soft_skills')}
+    </div>`;
+  }
+  return head('Soft-Skill Assessment','Assess your workplace soft skills through real scenarios with AI camera monitoring.')+
+  `<div class="card stack"><p>Six short scenarios covering Communication, Confidence, Teamwork, Leadership, Problem-solving and Interview behaviour. Camera monitoring checks focus during the assessment.</p>
+   <div><button class="btn" data-act="softStart">Start assessment →</button></div></div>`;
+};
+
+/* JOBS */
+V.jobs=()=>{
+  const filt=allJobs().filter(j=>!S.jf||j.type===S.jf);
+  return head('Job Matching','Jobs and internships ranked by your skill match.')+
+  `<div class="row"><span class="small muted">Filter:</span>${['','Job','Internship'].map(v=>`<button class="chip" aria-pressed="${(S.jf||'')===v}" data-act="jf" data-v="${v}">${v||'All'}</button>`).join('')}</div>
+  <div class="stack">${filt.map(j=>{const m=myMatch(j.skills);return`<div class="card stack">
+    <div class="row sb"><div><h3>${esc(j.role)}</h3><p class="small muted">${esc(j.co)} · ${esc(j.loc)}</p></div>
+    <div style="text-align:right"><span class="score" style="font-size:1.6rem">${m.pct}</span><div class="small muted">% match</div></div></div>
+    <div class="row">${tags(j.skills,S.skills)}</div>
+    <div class="bar ${band(m.pct)}"><b style="width:${m.pct}%"></b></div>
+    <div class="row small muted"><span>📅 Apply by ${fmt(j.dl)}</span><span>🎓 ${esc(j.elig)}</span></div>
+    <div class="row">${S.tracker[j.id]?`<span class="tag good">✓ ${esc(S.tracker[j.id])}</span>`:''}<button class="btn sm" data-act="save" data-id="${j.id}">Save</button><button class="btn sm" data-act="apply" data-id="${j.id}">Apply</button></div>
+  </div>`}).join('')||'<div class="card muted">No jobs match this filter.</div>'}</div>`;
+};
+
+/* EVENTS */
+V.events=()=>{
+  return head('Internships & Events','Hackathons, workshops and career events near your skills.')+
+  `<div class="grid">${EVENTS.map(e=>`<div class="card stack">
+    <div class="row sb"><span class="tag ${e.k==='Hackathon'?'bad':e.k==='Workshop'?'pink':'hi'}">${e.k}</span><span class="small muted">${fmt(e.d)}</span></div>
+    <h3>${esc(e.t)}</h3><p class="small muted">📍 ${esc(e.w)}</p>
+    <div class="row">${tags(e.tags)}</div>
+    <button class="btn ghost sm" data-act="toast" data-m="Registered (demo)">Register</button>
+  </div>`).join('')}`;
+};
+
+/* PORTFOLIO */
+V.portfolio=()=>{
+  const P=portfolio();
+  return head('Portfolio Builder','Build a strong profile to maximise your readiness score.')+
+  `<div class="grid2">
+  <div class="stack">
+    <div class="card stack"><h3>Links</h3>
+    ${[['LinkedIn','linkedin'],['GitHub','github'],['LeetCode','leetcode'],['Portfolio site','site']].map(([l,k])=>`<label>${l}<input type="text" data-bind="links.${k}" value="${esc(S.links[k])}"></label>`).join('')}</div>
+    <div class="card stack"><h3>Resume</h3>
+    <label style="cursor:pointer;border:2px dashed var(--line);border-radius:10px;padding:16px;text-align:center">
+      <div style="font-size:2rem">📄</div><span class="small muted">Upload resume (PDF, DOCX)</span>
+      <input type="file" id="resumeIn" accept=".pdf,.doc,.docx" hidden>
+    </label>
+    ${S.resume?`<span class="tag good">✓ ${esc(S.resume)}</span>`:''}</div>
+  </div>
+  <div class="stack">
+    <div class="card stack"><h3>Projects</h3>
+    ${S.projects.map((p,i)=>`<div class="row sb"><span><b>${esc(p.t)}</b> <span class="small muted">· ${esc(p.tech)}</span></span><button class="btn ghost sm" data-act="delProj" data-i="${i}">✕</button></div>`).join('')}
+    <input type="text" id="pt" placeholder="Project title"><input type="text" id="ptech" placeholder="Technologies, e.g. Java, SQL">
+    <button class="btn sm" data-act="addProj">+ Add project</button></div>
+    <div class="card stack"><h3>Certificates</h3>
+    ${S.certs.map((c,i)=>`<div class="row sb"><span>${esc(c)}</span><button class="btn ghost sm" data-act="delCert" data-i="${i}">✕</button></div>`).join('')}
+    <input type="text" id="ct" placeholder="Certificate name"><button class="btn sm" data-act="addCert">+ Add certificate</button></div>
+  </div></div>
+  <div class="card stack"><h3>Portfolio score: ${P.total}/100</h3>
+  <div class="bar"><b style="width:${P.total}%"></b></div>
+  <div class="grid">${P.pts.map(p=>`<div class="small"><div class="row sb"><span>${p[0]}</span><span class="tag ${p[2]===p[1]?'good':'warn'}">${p[2]}/${p[1]}</span></div></div>`).join('')}</div></div>`;
+};
+
+/* MOCK INTERVIEWS */
+let mi={type:null,i:0,res:null};
+function feedback(type,q,ans){
+  const kw=q[1]||[];const low=ans.toLowerCase();
+  if(type==='Aptitude'){const sc=low.includes(q[2])?100:0;return{score:sc,note:sc?'Correct!':'Expected: '+q[2]}}
+  const hits=kw.filter(k=>low.includes(k)).length;
+  const pct=kw.length?Math.round(100*hits/kw.length):low.length>50?70:40;
+  const notes=kw.length?`Keywords found: ${hits}/${kw.length}. ${hits<kw.length?'Missing: '+kw.filter(k=>!low.includes(k)).slice(0,3).join(', '):''}`:'Answer recorded.';
+  return{score:pct,note:notes};
+}
+V.mock=()=>{
+  if(!mi.type)return head('Mock Interviews','Practice HR, Technical, Behavioural, Aptitude and Coding questions with AI Voice & Camera Proctor.')+
+   `<div class="grid">${Object.keys(MOCK).map(t=>`<div class="card stack">
+     <span class="tag ${t==='HR'?'':t==='Technical'?'pink':t==='Coding'?'bad':'hi'}">${t}</span>
+     <h3>${t} Interview</h3>
+     ${S.mock[t]!=null?`<div class="bar ${band(S.mock[t])}"><b style="width:${S.mock[t]}%"></b></div><p class="small mono">${S.mock[t]}%</p>`:'<p class="small muted">Not attempted</p>'}
+     <button class="btn" data-act="mtype" data-v="${t}">Start →</button>
+   </div>`).join('')}</div>`;
+  const q=MOCK[mi.type][mi.i];
+  return head(mi.type+' Interview',`Question ${mi.i+1} of ${MOCK[mi.type].length} · Low-latency Voice Q&A + Camera Proctor`)+
+  `<div class="proctor-grid">
+    <div class="card stack">
+      <div class="row sb"><h3>${esc(q[0])}</h3><button class="voice-btn ghost" type="button" onclick="speakLowLatency(${JSON.stringify(q[0])})">Read Question</button></div>
+      <div class="voice-bar">
+        <button id="voiceAnsBtn" type="button" class="voice-btn" onclick="toggleVoiceAnswer()">Answer by Voice</button>
+        <label class="small" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer">
+          <input type="checkbox" ${voiceState.autoSpeak?'checked':''} onchange="voiceState.autoSpeak=this.checked"> Instant AI Voice Reply
+        </label>
+      </div>
+      ${mi.type==='Aptitude'?`<input type="text" id="ans" placeholder="Your answer (or speak above)">`:
+        `<textarea id="ans" placeholder="Type or speak your answer — AI replies immediately…" style="min-height:130px"></textarea>`}
+      ${mi.res?`<div class="card ${mi.res.score>=70?'good-card':'hi-card'}"><b>${mi.res.score}%</b> — ${esc(mi.res.note)}${mi.res.answer_accuracy?`<div class="small" style="margin-top:8px"><b>Answer accuracy:</b> ${esc(mi.res.answer_accuracy.accuracy_summary||mi.res.answer_accuracy.accuracy_label)}${mi.res.answer_accuracy.accuracy_label==='not_scored'?'':` · ${mi.res.answer_accuracy.accuracy_confidence}% confidence · ${mi.res.answer_accuracy.concept_coverage}% concept coverage`}${mi.res.answer_accuracy.message?`<br>${esc(mi.res.answer_accuracy.message)}`:''}<br><span class="muted">${esc(mi.res.answer_accuracy.notice||'Experimental estimate; check the reference answer.')}</span></div>`:''}${mi.res.voice_reply?`<div class="small" style="margin-top:4px"><b>AI Voice Reply:</b> ${esc(mi.res.voice_reply)}</div>`:''}</div>`:''}
+      <div class="row">
+        <button class="btn" data-act="mSubmit">Submit</button>
+        <button class="btn ghost" data-act="mNext">Next question</button>
+        <button class="btn ghost sm" data-act="mtype" data-v="">← Back</button>
+      </div>
+    </div>
+    ${proctorCard('mock_interview')}
+  </div>`;
+};
+
+/* STUDENT: UNEMPLOYMENT ANALYTICS */
+let stuAna={data:null,role:'',loading:false};
+async function loadStudentAnalytics(role=''){
+  stuAna.role=role;stuAna.loading=true;
+  const d=await apiCall('/api/analytics/student'+(role?'?role='+encodeURIComponent(role):''));
+  stuAna.data=d;stuAna.loading=false;
+  if(S.ui.view==='analytics')render();
+}
+V.analytics=()=>{
+  if(!stuAna.data&&!stuAna.loading)setTimeout(()=>loadStudentAnalytics(stuAna.role),10);
+  const d=stuAna.data;
+  return head('Youth Unemployment Analytics','Live CSV-backed labor market & readiness analytics (Histogram, Line Plot & Time-to-Placement Histogram).')+
+  `<div class="card row sb">
+    <label style="min-width:240px">Filter by Career Role
+      <select onchange="loadStudentAnalytics(this.value)">
+        <option value="">All Roles</option>
+        ${Object.keys(ROLES).map(r=>`<option value="${esc(r)}" ${stuAna.role===r?'selected':''}>${esc(r)}</option>`).join('')}
+      </select>
+    </label>
+    <button class="btn ghost sm" onclick="loadStudentAnalytics(stuAna.role)">Refresh Charts</button>
+  </div>`+
+  (d?`<div class="kpi-grid">
+    <div class="kpi-card"><div class="kpi-val">${d.kpis.current_youth_unemployment}%</div><div class="kpi-lbl">Youth Unemployment (15–24)</div></div>
+    <div class="kpi-card"><div class="kpi-val">${d.kpis.skill_mismatch_index}</div><div class="kpi-lbl">Skill Mismatch Index</div></div>
+    <div class="kpi-card"><div class="kpi-val">${d.kpis.ai_placement_rate}%</div><div class="kpi-lbl">AI-Assisted Placement Rate</div></div>
+    <div class="kpi-card"><div class="kpi-val">${d.kpis.avg_readiness_score}/100</div><div class="kpi-lbl">Avg Readiness Score</div></div>
+    <div class="kpi-card"><div class="kpi-val">${d.kpis.avg_placement_weeks} wks</div><div class="kpi-lbl">Avg Time-to-Placement</div></div>
+  </div>
+  <div class="grid2">
+    <div class="card stack"><h3>Readiness Score Distribution (Histogram)</h3><img class="chart-img" src="${d.charts.readiness_histogram}" alt="Readiness Score Histogram"></div>
+    <div class="card stack"><h3>Time-to-Placement Distribution (Histogram)</h3><img class="chart-img" src="${d.charts.placement_weeks_histogram}" alt="Time to Placement Histogram"></div>
+  </div>
+  <div class="card stack"><h3>Youth Unemployment vs AI Placement Trend (Line Plot)</h3><img class="chart-img" src="${d.charts.unemployment_line_plot}" alt="Youth Unemployment Line Plot"></div>`
+  :`<div class="card stack"><h3>Connecting to Python Analytics Backend…</h3><p class="small muted">Start the FastAPI server with <code>python main.py</code> and open <code>http://127.0.0.1:8001</code> to view live Matplotlib Histograms &amp; Line Plots from <code>data/candidates_dataset.csv</code> and <code>data/youth_unemployment_trends.csv</code>.</p></div>`);
+};
+
+/* EMPLOYER: MARKET ANALYTICS */
+let empAna={data:null,loading:false};
+async function loadEmployerAnalytics(){
+  empAna.loading=true;
+  empAna.data=await apiCall('/api/analytics/employer');
+  empAna.loading=false;
+  if(S.ui.view==='market')render();
+}
+V.market=()=>{
+  if(!empAna.data&&!empAna.loading)setTimeout(loadEmployerAnalytics,10);
+  const d=empAna.data;
+  return head('Employer Market Analytics','Real-time hiring demand, skill shortages, and talent-pool readiness analytics.')+
+  (d?`<div class="kpi-grid">
+    <div class="kpi-card"><div class="kpi-val">${d.kpis.total_active_jobs}</div><div class="kpi-lbl">Active Job Openings</div></div>
+    <div class="kpi-card"><div class="kpi-val">₹${d.kpis.avg_salary_lpa} LPA</div><div class="kpi-lbl">Avg Offered Salary</div></div>
+    <div class="kpi-card"><div class="kpi-val">${d.kpis.talent_pool_size}</div><div class="kpi-lbl">Evaluated Candidates</div></div>
+    <div class="kpi-card"><div class="kpi-val">${d.kpis.job_ready_pct}%</div><div class="kpi-lbl">Job-Ready Talent (&ge;70)</div></div>
+    <div class="kpi-card"><div class="kpi-val">${esc(d.kpis.top_shortage_skill)}</div><div class="kpi-lbl">Top In-Demand Skill</div></div>
+  </div>
+  <div class="grid2">
+    <div class="card stack"><h3>Skill Demand vs Candidate Supply</h3><img class="chart-img" src="${d.charts.skill_demand_chart}" alt="Skill Demand Chart"></div>
+    <div class="card stack"><h3>Talent Pool Readiness (Histogram)</h3><img class="chart-img" src="${d.charts.talent_readiness_histogram}" alt="Talent Readiness Histogram"></div>
+  </div>
+  <div class="card stack"><h3>Hiring Volume vs Time-to-Hire (Line Plot)</h3><img class="chart-img" src="${d.charts.hiring_trend_line}" alt="Hiring Trend Line Plot"></div>`
+  :`<div class="card stack"><h3>Connecting to Python Market Analytics Backend…</h3><p class="small muted">Run <code>python main.py</code> and open <code>http://127.0.0.1:8001</code> to view live Market Analytics charts.</p></div>`);
+};
+
+/* ROADMAP */
+V.roadmap=()=>{
+  if(!S.role)return head('Dream Roadmap','Choose a target role to build your personal plan.')+`<div class="card stack"><p class="muted">Your roadmap will use your chosen career, skills, projects, and interview progress.</p>${go('analyzer','Choose your target role')}</div>`;
+  const r=readiness(),req=roleReq(),gap=req.filter(s=>!S.skills.includes(s));
+  const steps=[
+    {done:true,prog:false,t:'Choose target role',d:'You are targeting '+S.role+' at '+(S.dream||'your chosen company')+'.'},
+    {done:S.skills.length>=2,prog:S.skills.length>0,t:'Build core skills',d:gap.length?'Missing: '+gap.slice(0,3).join(', ')+'.':'All core skills marked ✓'},
+    {done:Object.keys(S.verified).length>=2,prog:Object.keys(S.verified).length>0,t:'Verify skills',d:'Verified: '+Object.keys(S.verified).join(', ')||'Take the skill verification tests.'},
+    {done:S.projects.length>=3,prog:S.projects.length>0,t:'Complete 3+ projects',d:S.projects.length+' project(s) added.'},
+    {done:S.resume!=='',prog:false,t:'Upload resume & portfolio',d:S.resume?S.resume:'Upload your CV and add project links.'},
+    {done:S.mock.Technical>=70,prog:S.mock.Technical!=null,t:'Pass mock interviews',d:S.mock.Technical!=null?'Technical: '+S.mock.Technical+'%':'Start mock interviews to practise.'},
+    {done:Object.keys(S.tracker).some(k=>S.tracker[k]==='Applied'),prog:false,t:'Apply to jobs',d:'Track applications for '+(S.dream||S.role)+'.'},
+    {done:false,prog:false,t:'Get hired 🎉',d:'Your readiness: '+r.score+'/100'}
+  ];
+  return head('Dream Roadmap','Your step-by-step path toward '+esc(S.role)+' at '+esc(S.dream)+'.')+
+  `<div class="card steps">${steps.map(s=>`<div class="step">
+    <div class="dot ${s.done?'done':s.prog?'prog':''}">${s.done?'✓':'○'}</div>
+    <div><h3>${esc(s.t)}</h3><p class="small muted">${esc(s.d)}</p></div>
+  </div>`).join('')}</div>
+  <div class="card"><div class="bar"><b style="width:${r.score}%"></b></div><p class="small muted" style="margin-top:6px">Overall readiness ${r.score}/100</p></div>`;
+};
+
+/* SKILL VERIFICATION */
+let vr=null;
+V.verify=()=>{
+  if(vr){
+    const q=BANK[vr.s][vr.i];
+    return head('Skill Verification','Answer 3 questions to verify your skill.')+
+    `<div class="card stack"><div class="row sb"><h3>${esc(vr.s)}</h3><span class="small muted">${vr.i+1}/3</span></div>
+     <p><b>${esc(q[0])}</b></p>
+     <div class="stack">${q[1].map((o,i)=>`<button class="opt" data-act="vAns" data-i="${i}">${esc(o)}</button>`).join('')}</div></div>`;
+  }
+  return head('Skill Verification','Pass a 3-question quiz to earn a verified badge.')+
+  `<div class="grid">${Object.keys(BANK).map(s=>`<div class="card stack">
+    <div class="row sb"><h3>${esc(s)}</h3>${S.verified[s]?`<span class="tag good">✓ ${S.verified[s]}</span>`:''}</div>
+    ${S.skills.includes(s)?`<button class="btn sm" data-act="vStart" data-s="${esc(s)}">Verify ${s}</button>`:`<button class="btn ghost sm" data-act="gotSkill" data-s="${esc(s)}">+ Add skill first</button>`}
+  </div>`).join('')}`;
+};
+
+/* APPLICATION TRACKER */
+V.tracker=()=>{
+  const by=s=>allJobs().filter(j=>S.tracker[j.id]===s);
+  const btns=(j,s)=>STAGES.filter(x=>x!==s).map(x=>`<button class="btn ghost sm" style="font-size:.72rem;padding:3px 8px" data-act="mv" data-id="${j.id}" data-v="${x}">${x}</button>`).join('')+
+    `<button class="btn ghost sm" style="font-size:.72rem;padding:3px 8px;color:var(--bad);border-color:var(--bad)" data-act="rm" data-id="${j.id}">Remove</button>`;
+  return head('Application Tracker','Track every application from saved to selected.')+
+  `<div class="kan">${STAGES.map(s=>`<div>
+    <h4>${s} · ${by(s).length}</h4>
+    ${by(s).map(j=>`<div class="mini"><b>${esc(j.role)}</b><span class="muted small">${esc(j.co)}</span>${btns(j,s)}</div>`).join('')}
+  </div>`).join('')}</div>
+  <div class="card small muted">Save or apply to jobs from the ${go('jobs','Job Matching')} page and they appear here.</div>`;
+};
+
+/* MENTORS */
+V.mentors=()=>{
+  return head('Mentors & Alumni','Ask teachers, industry mentors and alumni for guidance.')+
+  (S.requests.length?`<div class="card stack"><h3>Your requests</h3>${S.requests.map(r=>{const m=MENTORS.find(x=>x.id===r.mid);return`<div class="row sb"><span><b>${esc(m.n)}</b> · ${esc(r.topic)}<br><span class="small muted">${esc(r.msg||'')}</span>${r.reply?`<br><span class="small">Reply: ${esc(r.reply)}</span>`:''}</span><span class="tag ${r.status==='Pending'?'warn':'good'}">${r.status}</span></div>`}).join('')}</div>`:'')+
+  `<div class="grid">${MENTORS.map(m=>`<div class="card stack">
+    <div class="row"><div class="ava">${m.n.charAt(0)}</div><div><h3>${m.n}</h3><p class="small muted">${m.r}</p></div></div>
+    <div class="row"><span class="tag">${m.a}</span>${tags(m.x)}</div>
+    <label for="t_${m.id}">Topic<select id="t_${m.id}">${['Project review','Career advice','Mock interview','Roadmap help'].map(t=>`<option>${t}</option>`).join('')}</select></label>
+    <input type="text" id="msg_${m.id}" placeholder="Short message">
+    <button class="btn sm" data-act="req" data-id="${m.id}">Send request</button>
+  </div>`).join('')}`;
+};
+
+/* PAID TRAINING */
+V.training=()=>{
+  const gap=roleReq().filter(s=>!S.skills.includes(s)),items=[];
+  gap.forEach(s=>items.push({k:'Live classes',t:s+' live bootcamp',w:'4 weeks, weekends',p:'₹'+(1999+s.length*100),why:'Missing skill: '+s}));
+  if(softAvg()<75)items.push({k:'Communication',t:'Spoken English & presentation lab',w:'3 weeks, evenings',p:'₹1,499',why:'Soft-skill avg: '+softAvg()+'%'});
+  items.push({k:'Interview training',t:'Mock interview intensive',w:'2 weeks, 3 live sessions',p:'₹1,299',why:'Build interview confidence'});
+  items.push({k:'Industry programme',t:S.role+' job-ready programme',w:'8 weeks + projects',p:'₹5,999',why:'Aimed at '+S.role+' hiring'});
+  return head('Paid Skill Training','Live, recorded, technical and interview training tailored to your gaps.')+
+  `<div class="grid">${items.map(i=>`<div class="card stack"><span class="tag pink">${i.k}</span><h3>${esc(i.t)}</h3>
+    <p class="small muted">${i.w} · <b>${i.p}</b></p><p class="small"><b>Why:</b> ${esc(i.why)}</p>
+    <button class="btn ghost sm" data-act="toast" data-m="Enquiry noted (demo)">Enquire</button>
+  </div>`).join('')}`;
+};
+
+/* EMPLOYER */
+V.ejobs=()=>`${head('Company Workspace','Post jobs and manage your openings.')}
+  <div class="card stack"><h3>Company profile</h3><label>Company name<input type="text" data-bind="company" value="${esc(S.company)}"></label></div>
+  <div class="card stack"><h3>Post a job or internship</h3>
+  <div class="grid2"><label>Role title<input type="text" id="jr" placeholder="e.g. Python Developer"></label>
+  <label>Type<select id="jt"><option>Job</option><option>Internship</option></select></label>
+  <label>Location<input type="text" id="jl" placeholder="City or Remote"></label>
+  <label>Deadline<input type="date" id="jd" value="2026-11-20"></label></div>
+  <div><b class="small">Required skills</b><div class="row" style="margin-top:8px">${SKILLS.map(s=>`<button class="chip" aria-pressed="${(S.draft||[]).includes(s)}" data-act="dSkill" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div></div>
+  <button class="btn" data-act="postJob">Post job</button></div>
+  <div class="card stack"><h3>Your postings</h3>${S.customJobs.length?S.customJobs.map(j=>`<div class="row sb"><span><b>${esc(j.role)}</b> · ${j.type} · ${esc(j.loc)}</span><div class="row"><button class="btn ghost sm" data-act="rank" data-id="${j.id}">Rank candidates</button><button class="btn ghost sm" data-act="delJob" data-id="${j.id}">Remove</button></div></div>`).join(''):'<p class="small muted">No postings yet.</p>'}</div>`;
+
+function candList(){
+  const job=jobById(S.empJob)||JOBS[0];
+  const youC={n:S.name+' (student view)',c:'Your profile',skills:S.skills,ver:Object.keys(S.verified),pr:S.projects.length,rd:readiness().score,you:1};
+  const mn=+(S.minM||0);
+  const rows=[...CANDS,youC].map(c=>{const m=matchScore(c.skills,c.ver,c.pr,job.skills);const rank=Math.round(.6*m.pct+.2*100*job.skills.filter(s=>c.ver.includes(s)).length/job.skills.length+.1*Math.min(c.pr,3)/3*100+.1*c.rd);return{c,m,rank}})
+   .filter(x=>x.m.pct>=mn&&(!S.vOnly||x.c.ver.some(s=>job.skills.includes(s)))&&(!S.fSkill||x.c.skills.includes(S.fSkill))).sort((a,b)=>b.rank-a.rank);
+  return{job,rows};
+}
+V.ecand=()=>{
+  const{job,rows}=candList();
+  return head('Candidate Ranking','Candidates ranked: 60% skill match, 20% verified, 10% projects, 10% readiness.')+
+  `<div class="card grid"><label>Job<select data-sel="empJob">${allJobs().map(j=>`<option value="${j.id}" ${j.id===job.id?'selected':''}>${esc(j.role)} · ${esc(j.co)}</option>`).join('')}</select></label>
+   <label>Min match<select data-sel="minM">${[0,40,60,80].map(v=>`<option value="${v}" ${+(S.minM||0)===v?'selected':''}>${v}%</option>`).join('')}</select></label>
+   <label>Must have skill<select data-sel="fSkill"><option value="">Any</option>${job.skills.map(s=>`<option ${S.fSkill===s?'selected':''}>${s}</option>`).join('')}</select></label></div>
+  <div class="stack">${rows.map(({c,m,rank},i)=>{const key=job.id+'|'+c.n,sl=S.shortlist[key],iv=S.interviews[key];return`<div class="card stack">
+   <div class="row sb"><div><div class="row" style="gap:8px"><div class="ava">${c.n.charAt(0)}</div><div><h3>#${i+1} ${esc(c.n)}</h3><span class="small muted">${esc(c.c)} · ${c.pr} projects</span></div></div></div>
+   <div style="text-align:right"><span class="score" style="font-size:1.6rem">${rank}</span><div class="small muted">rank score</div></div></div>
+   <div class="row">${job.skills.map(s=>c.skills.includes(s)?`<span class="tag ${c.ver.includes(s)?'good':'ok'}">${s}${c.ver.includes(s)?' ✓':''}</span>`:`<span class="tag miss">${s}</span>`).join('')}</div>
+   <div class="row"><button class="btn ${sl?'':'ghost'} sm" data-act="short" data-k="${esc(key)}">${sl?'✓ Shortlisted':'Shortlist'}</button>
+   ${sl?`<input type="date" id="sd_${i}" value="${iv||'2026-11-10'}" style="width:auto"><button class="btn sm" data-act="sched" data-k="${esc(key)}" data-i="${i}" data-you="${c.you?1:''}">Schedule</button>`:''}</div>
+  </div>`}).join('')||'<div class="card muted">No candidates match these filters.</div>'}</div>`;
+};
+
+V.mhome=()=>{
+  const r=readiness();
+  return head('Mentor Desk','Requests from students appear here.')+
+  `<div class="card stack"><h3>Mentee snapshot</h3><p>Readiness <b>${r.score}/100</b> · target ${esc(S.role)} · weakest: ${esc(r.weak.join(', '))}</p><div class="row">${tags(S.skills)}</div></div>
+  <div class="stack">${S.requests.map((x,i)=>{const m=MENTORS.find(y=>y.id===x.mid);return`<div class="card stack"><div class="row sb"><span><b>${m.n}</b> · ${esc(x.topic)}<br><span class="small muted">${esc(x.msg||'No message')}</span></span><span class="tag ${x.status==='Pending'?'warn':'good'}">${x.status}</span></div>
+   ${x.status==='Pending'?`<label>Reply<textarea id="rp${i}" style="min-height:70px" placeholder="Advice for the student…"></textarea></label><button class="btn sm" data-act="reply" data-i="${i}">Send reply</button>`:`<p class="small">Reply: ${esc(x.reply)}</p>`}</div>`}).join('')||'<div class="card muted small">No requests yet. Switch to Student, open Mentors and send one.</div>'}</div>`;
+};
+
+V.arch=()=>{
+  const A=(x1,y1,x2,y2)=>`<path class="ln" d="M${x1} ${y1}L${x2} ${y2}"/><path class="ah" d="M${x2} ${y2}l-5 -8h10z"/>`;
+  const box=(x,y,w,h,t,s,c='bx')=>`<rect class="${c}" x="${x}" y="${y}" width="${w}" height="${h}" rx="8"/><text class="t" x="${x+w/2}" y="${y+(s?h/2-2:h/2+5)}" text-anchor="middle">${t}</text>${s?`<text class="s" x="${x+w/2}" y="${y+h/2+15}" text-anchor="middle">${s}</text>`:''}`;
+  const ml=[['Ridge regression','Readiness score'],['Logistic regression','Placement probability'],['K-Means','Readiness segments'],['Normalize + split','Clean text · sentences'],['Tokenize + filter','Words · stopwords'],['Stem + n-grams','Porter · uni/bi-grams'],['TF-IDF + cosine','Corpus IDF · similarity'],['Skill extraction','Required phrase matching'],['Answer accuracy','Reference · coverage · class']];
+  const j=['Analyze','Learn','Improve','Build','Verify','Match','Apply','Hired'];
+  return head('Architecture & Flow','Live system flow with classical ML, the NLP pipeline, CSV data, and SQLite storage.')+
+  `<div class="card scroll"><svg viewBox="0 0 920 660" role="img" aria-label="Software architecture with regression, classification, clustering, NLP preprocessing and similarity, answer accuracy, CSV corpus, SQLite, and the web application">
+   ${box(40,14,250,52,'Student / Job seeker','Learn, practise, apply')}${box(335,14,250,52,'Company / HR','Post jobs, rank, interview')}${box(630,14,250,52,'Mentor / Alumni','Review, advise, mock')}
+   ${A(165,66,165,108)}${A(460,66,460,108)}${A(755,66,755,108)}
+   ${box(40,110,840,66,'Frontend: browser application','Login · dashboards · mock interviews · job readiness · architecture view','ac')}
+   ${A(460,176,460,214)}${box(40,216,840,52,'Backend API','/api/nlp/analyze-text · /api/ml/readiness · accounts · jobs · analytics')}
+   ${A(260,268,260,306)}${A(740,268,740,306)}
+   <rect class="ac" x="40" y="308" width="440" height="214" rx="10"/><text class="tx" x="60" y="334">Classical ML + NLP pipeline</text>
+   ${ml.map((m,i)=>{const x=50+(i%3)*140,y=348+Math.floor(i/3)*56;return`<rect class="bx" x="${x}" y="${y}" width="132" height="48" rx="6"/><text class="t" x="${x+66}" y="${y+21}" text-anchor="middle">${m[0]}</text><text class="s" x="${x+66}" y="${y+38}" text-anchor="middle">${m[1]}</text>`}).join('')}
+   <path class="ln" d="M480 415H532"/><path class="ah" d="M480 415l8 -5v10z"/><path class="ah" d="M532 415l-8 -5v10z"/><text class="s" x="506" y="400" text-anchor="middle">API</text>
+   <rect class="bx" x="534" y="308" width="346" height="214" rx="10"/><text class="tx" x="554" y="334">CSV datasets + SQLite</text>
+   ${['CSV: candidate training','CSV: jobs & courses','CSV: unemployment trends','CSV: answer accuracy pairs','SQLite: users & profiles','SQLite: jobs & applications','SQLite: mentors & logs','models/: trained weights'].map((d,i)=>`<text class="t" x="${554+(i%2)*170}" y="${365+Math.floor(i/2)*32}">${d}</text>`).join('')}
+   <text class="s" x="554" y="500">CSV seeds tables and trains models; SQLite stores app data</text>
+   ${A(460,522,460,556)}
+   ${j.map((s,i)=>`<rect class="${i===7?'hi':'bx'}" x="${40+i*105}" y="560" width="97" height="44" rx="6"/><text class="${i===7?'dk':'t'}" x="${40+i*105+48.5}" y="587" text-anchor="middle">${s}</text>`).join('')}
+   <text class="s" x="40" y="628">Dashboard predictions use POST /api/ml/readiness: Ridge score · Logistic probability · K-Means segment.</text>
+   <text class="s" x="40" y="646">Interview answers use reference matching and concept coverage. NLP corpus: data/nlp_training_dataset.csv.</text></svg></div>`;
+};
+
+/* ═══ SHELL ═══ */
+const _svg=(d)=>`<svg viewBox="0 0 24 24">${d}</svg>`;
+const ICONS={
+  dash:_svg('<rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/>'),
+  analytics:_svg('<path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>'),
+  analyzer:_svg('<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>'),
+  courses:_svg('<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>'),
+  soft:_svg('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'),
+  jobs:_svg('<rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>'),
+  events:_svg('<rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/>'),
+  portfolio:_svg('<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>'),
+  mock:_svg('<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/>'),
+  roadmap:_svg('<polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" x2="9" y1="3" y2="18"/><line x1="15" x2="15" y1="6" y2="21"/>'),
+  verify:_svg('<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>'),
+  tracker:_svg('<rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/>'),
+  mentors:_svg('<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>'),
+  training:_svg('<path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>'),
+  arch:_svg('<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M6 9v3a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9"/><path d="M12 14v1"/>'),
+  nlp:_svg('<path d="M4 5h16M4 10h9M4 15h16M4 20h9"/><circle cx="17" cy="10" r="3"/><circle cx="17" cy="20" r="3"/>'),
+  ejobs:_svg('<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>'),
+  ecand:_svg('<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>'),
+  market:_svg('<path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>'),
+  mhome:_svg('<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>')
+};
+function render(){
+  if(activeSession&&!accountProfileReady()){
+    S.ui.view='setup';
+    document.querySelector('.shell').classList.add('setup-mode');
+    $('#nav').style.display='none';
+    $('#roleSeg').style.display='none';
+    $('#main').innerHTML=V.setup();
+    save();
+    return;
+  }
+  document.querySelector('.shell').classList.remove('setup-mode');
+  $('#nav').style.display='';
+  $('#roleSeg').style.display='';
+  const{role,view}=S.ui;
+  if(!NAV[role].some(n=>n[0]===view))S.ui.view=NAV[role][0][0];
+  $('#roleSeg').innerHTML=[['student','Student'],['employer','Employer'],['mentor','Mentor']].map(([k,l])=>`<button aria-pressed="${role===k}" data-act="role" data-v="${k}">${l}</button>`).join('');
+  $('#nav').innerHTML=NAV[role].map(([k,l],idx)=>(idx===2&&role==='student'?'<div class="nav-sep"></div>':'')+(idx===10&&role==='student'?'<div class="nav-sep"></div>':'')+`<button data-act="nav" data-v="${k}" ${S.ui.view===k?'aria-current="page"':''}><span class="navico">${ICONS[k]||''}</span>${l}</button>`).join('');
+  $('#main').innerHTML=V[S.ui.view]?.()??'<div class="card">Coming soon.</div>';
+  save();
+}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-act]');if(!b)return;const d=b.dataset,a=d.act;
+  switch(a){
+   case'role':stopProctorCamera();S.ui.role=d.v;S.ui.view=NAV[d.v][0][0];break;
+   case'nav':if(d.v!=='soft'&&d.v!=='mock')stopProctorCamera();S.ui.view=d.v;window.scrollTo({top:0});break;
+   case'completeSetup':
+     if(!accountProfileReady()){toast(activeSession?.role==='student'?'Choose a target role and enter a company name first.':'Enter your organization name first.');return;}
+     S.ui.view='dash';save();toast('Your profile is saved');break;
+   case'skill':S.skills=S.skills.includes(d.s)?S.skills.filter(x=>x!==d.s):[...S.skills,d.s];break;
+   case'gotSkill':if(!S.skills.includes(d.s))S.skills.push(d.s);toast(d.s+' added');break;
+   case'softStart':soft={i:0,a:[],run:1};setTimeout(()=>startProctorCamera('soft_skills'),80);break;
+   case'softAns':soft.a.push(SOFT[soft.i][2][+d.i][1]);soft.i++;if(soft.i>=6){S.soft={};SOFT.forEach((q,i)=>S.soft[q[0]]=Math.round(soft.a[i]/4*100));soft={i:0,a:[],run:0};stopProctorCamera();}break;
+   case'jf':S.jf=d.v;break;
+   case'save':S.tracker[d.id]='Saved';toast('Saved to tracker');break;
+   case'apply':S.tracker[d.id]='Applied';toast('Applied!');break;
+   case'mv':S.tracker[d.id]=d.v;break;
+   case'rm':delete S.tracker[d.id];break;
+   case'mtype':mi={type:d.v||null,i:0,res:null};if(mi.type){setTimeout(()=>{startProctorCamera('mock_interview');if(voiceState.autoSpeak)speakLowLatency(MOCK[mi.type][0][0]);},80);}else stopProctorCamera();break;
+   case'mNext':mi.i=(mi.i+1)%MOCK[mi.type].length;mi.res=null;if(voiceState.autoSpeak)setTimeout(()=>speakLowLatency(MOCK[mi.type][mi.i][0]),60);break;
+   case'mSubmit':{const t=($('#ans')||{}).value||'';if(!t.trim()){toast('Type or speak an answer first');return}submitMockAnswer(t);return;}
+   case'vStart':vr={s:d.s,i:0,c:0};break;
+   case'vAns':{const q=BANK[vr.s][vr.i];if(+d.i===q[2])vr.c++;vr.i++;if(vr.i>=3){if(vr.c>=2){S.verified[vr.s]=vr.c===3?'Advanced':'Intermediate';toast(vr.s+' verified ✓')}else toast('Score '+vr.c+'/3 — try again.');vr=null}break}
+   case'addProj':{const t=$('#pt')?.value.trim();if(!t){toast('Add a project title');return}S.projects.push({t,tech:$('#ptech')?.value.trim()||'—'});$('#pt').value='';$('#ptech').value='';break}
+   case'delProj':S.projects.splice(+d.i,1);break;
+   case'addCert':{const t=$('#ct')?.value.trim();if(t){S.certs.push(t);$('#ct').value=''}break}
+   case'delCert':S.certs.splice(+d.i,1);break;
+   case'req':{const t=$('#t_'+d.id)?.value,m=$('#msg_'+d.id)?.value;S.requests.push({mid:d.id,topic:t,msg:m,status:'Pending'});toast('Request sent');break}
+   case'reply':{const t=$('#rp'+d.i)?.value.trim();if(!t){toast('Write a reply first');return}S.requests[+d.i].status='Replied';S.requests[+d.i].reply=t;toast('Reply sent');break}
+   case'dSkill':S.draft=(S.draft||[]).includes(d.s)?S.draft.filter(x=>x!==d.s):[...(S.draft||[]),d.s];break;
+   case'postJob':{const r=$('#jr')?.value.trim(),sk=S.draft||[];if(!r||!sk.length){toast('Add role title and pick skills');return}
+     S.customJobs.push({id:'c'+Date.now(),co:S.company||'Your company',role:r,type:$('#jt')?.value,loc:$('#jl')?.value||'Not set',int:'2026-11-25',dl:$('#jd')?.value,elig:'Set by employer',skills:sk});S.draft=[];toast('Posted ✓');break}
+   case'delJob':S.customJobs=S.customJobs.filter(j=>j.id!==d.id);break;
+   case'rank':S.empJob=d.id;S.ui.view='ecand';break;
+   case'short':if(S.shortlist[d.k])delete S.shortlist[d.k];else S.shortlist[d.k]=1;break;
+   case'sched':{const v=$('#sd_'+d.i)?.value;S.interviews[d.k]=v;if(d.you){const j=jobById(d.k.split('|')[0]);S.notices.push(j.co+' scheduled an interview for '+j.role+' on '+fmt(v)+'.');if(!S.tracker[j.id]||S.tracker[j.id]==='Saved'||S.tracker[j.id]==='Applied')S.tracker[j.id]='Interview'}toast('Interview scheduled');break}
+   case'clearNotices':S.notices=[];break;
+   case'toast':toast(d.m);return;
+   case'refreshMl':classicalMlState={key:'',loading:false,result:null};break;
+   case'analyzeNlp':nlpLabState.text=$('#nlpText')?.value||nlpLabState.text;runNlpLab();return;
+  }
+  render();
+});
+document.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.dataset.courseId){
+    if(t.value)S.courses[t.dataset.courseId]=t.value;else delete S.courses[t.dataset.courseId];
+    save();
+    if(t.value==='done')toast('Course completed ✓');
+    render();
+    return;
+  }
+  if(t.dataset.sel){S[t.dataset.sel]=t.value;render();return}
+  if(t.id==='resumeIn'&&t.files[0]){S.resume=t.files[0].name;render();toast('Resume attached ✓')}
+});
+document.addEventListener('input',e=>{
+  if(e.target.dataset.nlpInput){nlpLabState.text=e.target.value;S.nlpText=e.target.value;save();return;}
+  const p=e.target.dataset.bind;if(!p)return;
+  const k=p.split('.');if(k.length===2)S[k[0]][k[1]]=e.target.value;else S[p]=e.target.value;
+  save();
+});
+(async function restoreSession(){
+  let saved=null;
+  try{
+    saved=JSON.parse(localStorage.getItem(SESSION_KEY)||'null');
+    if(!saved?.token){if(saved)localStorage.removeItem(SESSION_KEY);return;}
+    await loginUser(saved);
+  }catch(e){
+    localStorage.removeItem(SESSION_KEY);
+    authWrap.style.display='grid';appWrap.style.display='none';
+    if(saved?.email)document.getElementById('lemail').value=saved.email;
+    const err=document.getElementById('loginErr');
+    err.textContent='Your session expired. Log in to load your saved profile.';
+    err.classList.add('show');
+  }
+})();
+</script>
+</body>
+</html>

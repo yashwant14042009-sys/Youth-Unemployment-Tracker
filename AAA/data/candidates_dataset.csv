@@ -1,0 +1,61 @@
+candidate_id,name,college,target_role,skills,verified_skills,tech_skill_ratio,verified_ratio,mock_interview_score,soft_skill_score,projects_count,portfolio_score,course_progress,readiness_score,placed,time_to_placement_weeks,skill_gap_count
+cand_001,Siddharth S.,NIT Calicut,Data Analyst,SQL|Python,,0.333,0.0,52,50,1,63,0.81,41.6,0,20,4
+cand_002,Imran D.,Christ University,Digital Marketer,Content Writing|Excel,,0.333,0.0,73,54,5,100,0.42,52.1,0,13,4
+cand_003,Aisha V.,VIT Vellore,UI/UX Designer,JavaScript|HTML/CSS|Prototyping|User Research,,0.667,0.0,43,66,1,53,0.89,51.2,0,14,2
+cand_004,Rahul A.,Osmania University,Cybersecurity Analyst,Networking|Cryptography|Cybersecurity Basics|Python|Linux,Cryptography|Networking|Python|Cybersecurity Basics,0.833,0.667,87,60,1,69,0.42,64.9,1,15,1
+cand_005,Sneha S.,PES University,Business Analyst,SQL|Data Visualization|Excel|Power BI,Data Visualization,0.667,0.167,48,71,4,86,0.99,66.4,1,15,2
+cand_006,Aisha A.,SRM Institute,Software Developer,Spring Boot|DSA,Spring Boot,0.333,0.167,51,78,3,72,0.74,54.2,0,18,4
+cand_007,Rohit K.,Anna University,Data Analyst,Excel|Statistics|Python,Python|Statistics,0.5,0.333,95,79,4,89,0.41,69.6,1,9,3
+cand_008,Vikram G.,RVCE Bengaluru,Digital Marketer,Excel|Analytics|SEO,Analytics,0.5,0.167,76,71,5,98,0.98,68.8,1,14,3
+cand_009,Arjun G.,RVCE Bengaluru,UI/UX Designer,Git|JavaScript|Figma|HTML/CSS,JavaScript|HTML/CSS|Git,0.667,0.5,84,88,3,82,0.82,76.4,1,13,2
+cand_010,Fatima V.,Anna University,Cybersecurity Analyst,Linux|Git|Cybersecurity Basics|Networking|Python|Cryptography,Linux|Cryptography|Cybersecurity Basics,1.0,0.5,94,95,3,73,0.29,83.3,1,9,0
+cand_011,Arjun T.,COEP Pune,Business Analyst,Python|Requirement Analysis|SQL,SQL,0.5,0.167,93,80,4,84,0.95,70.4,1,14,3
+cand_012,Fatima D.,COEP Pune,Software Developer,DSA|Git|REST APIs|Java,Git,0.667,0.167,42,63,1,60,0.67,51.5,0,14,2
+cand_013,Rohan A.,Jadavpur University,Data Analyst,Excel|SQL,,0.333,0.0,93,63,1,58,0.43,46.2,0,16,4
+cand_014,Vikram S.,Christ University,Digital Marketer,Canva|Analytics|Content Writing|Excel|Social Media|SEO,,1.0,0.0,44,84,4,89,0.57,68.6,1,15,0
+cand_015,Rohan S.,VIT Vellore,UI/UX Designer,Figma|HTML/CSS|Prototyping|Git,HTML/CSS|Git|Figma,0.667,0.5,55,71,2,81,0.94,66.9,0,10,2
+cand_016,Arjun T.,Jadavpur University,Cybersecurity Analyst,Linux|Python|Cryptography,Linux,0.5,0.167,93,67,1,47,0.53,55.3,1,16,3
+cand_017,Kavya A.,NIT Calicut,Business Analyst,Python|Requirement Analysis|SQL|Excel|Power BI|Data Visualization,,1.0,0.0,75,89,5,91,0.81,74.1,1,12,0
+cand_018,Priya P.,COEP Pune,Software Developer,Java|SQL|REST APIs|Spring Boot|DSA|Git,Java|DSA|SQL,1.0,0.5,75,80,1,61,0.31,69.2,1,11,0
+cand_019,Neha V.,SRM Institute,Data Analyst,Excel|Python|Data Visualization|SQL,SQL|Python,0.667,0.333,86,46,1,56,0.72,58.0,1,16,2
+cand_020,Ananya G.,RVCE Bengaluru,Digital Marketer,Social Media|SEO|Content Writing,SEO,0.5,0.167,48,70,5,100,0.48,60.4,0,16,3
+cand_021,Priya V.,PSG Tech,UI/UX Designer,Git|Figma|HTML/CSS|User Research,,0.667,0.0,94,48,5,94,0.45,62.5,0,12,2
+cand_022,Rohan D.,Christ University,Cybersecurity Analyst,Networking|Git|Python|Linux,,0.667,0.0,38,63,2,74,0.98,53.7,0,16,2
+cand_023,Rahul P.,COEP Pune,Business Analyst,Excel|Python|Power BI|Data Visualization|Requirement Analysis|SQL,Requirement Analysis|SQL,1.0,0.333,47,69,2,55,0.48,66.8,1,10,0
+cand_024,Siddharth G.,Jadavpur University,Software Developer,REST APIs|Java|Spring Boot,Java|REST APIs,0.5,0.333,53,52,2,82,0.56,51.8,0,16,3
+cand_025,Karthik S.,COEP Pune,Data Analyst,Python|Excel|SQL,Python,0.5,0.167,92,72,2,60,0.86,60.6,1,12,3
+cand_026,Ananya K.,SRM Institute,Digital Marketer,Analytics|Social Media|Canva,,0.5,0.0,87,59,3,86,0.63,60.4,0,14,3
+cand_027,Meera N.,PES University,UI/UX Designer,Prototyping|JavaScript|Figma,,0.5,0.0,76,69,3,89,0.84,61.2,0,11,3
+cand_028,Kavya R.,COEP Pune,Cybersecurity Analyst,Networking|Python|Git|Cybersecurity Basics,Git,0.667,0.167,65,46,3,85,0.49,61.3,0,13,2
+cand_029,Arjun P.,Christ University,Business Analyst,Data Visualization|Requirement Analysis|Python|Power BI|Excel,Power BI,0.833,0.167,80,66,2,73,0.68,65.4,0,12,1
+cand_030,Karthik P.,Anna University,Software Developer,Git|Spring Boot|DSA|SQL|REST APIs|Java,SQL|Spring Boot|Git|REST APIs,1.0,0.667,70,84,5,100,0.32,84.0,1,8,0
+cand_031,Ananya K.,Christ University,Data Analyst,SQL|Excel,SQL,0.333,0.167,67,68,5,96,0.79,57.9,0,13,4
+cand_032,Rohan N.,Osmania University,Digital Marketer,Content Writing|Canva|Analytics,,0.5,0.0,73,57,1,56,0.35,44.2,0,19,3
+cand_033,Karthik R.,PSG Tech,UI/UX Designer,Prototyping|Git|User Research|JavaScript|HTML/CSS,JavaScript,0.833,0.167,66,58,2,80,0.73,65.5,0,15,1
+cand_034,Meera D.,Anna University,Cybersecurity Analyst,Git|Cybersecurity Basics,,0.333,0.0,55,63,3,94,0.66,49.9,0,15,4
+cand_035,Ananya N.,Christ University,Business Analyst,Excel|Requirement Analysis|Power BI,Power BI,0.5,0.167,67,68,1,48,0.87,51.4,0,18,3
+cand_036,Imran M.,Anna University,Software Developer,Java|Spring Boot|Git|SQL|DSA,DSA|Spring Boot|SQL|Java,0.833,0.667,55,69,4,78,0.54,73.6,1,13,1
+cand_037,Priya K.,PSG Tech,Data Analyst,Statistics|SQL|Data Visualization|Python|Power BI|Excel,Python|SQL|Excel|Statistics|Data Visualization,1.0,0.833,54,66,3,72,0.59,77.6,1,10,0
+cand_038,Karthik P.,NIT Calicut,Digital Marketer,Excel|Canva,,0.333,0.0,60,56,1,66,0.97,42.6,0,16,4
+cand_039,Vikram N.,NIT Calicut,UI/UX Designer,HTML/CSS|Git|Prototyping|User Research|Figma|JavaScript,JavaScript|Prototyping|Figma,1.0,0.5,48,80,5,100,0.79,81.3,1,8,0
+cand_040,Tanvi S.,Osmania University,Cybersecurity Analyst,Cryptography|Python|Git|Cybersecurity Basics,Cryptography,0.667,0.167,75,86,2,57,0.77,62.2,0,11,2
+cand_041,Priya N.,RVCE Bengaluru,Business Analyst,Requirement Analysis|Data Visualization|Excel|Power BI|SQL|Python,Power BI|Requirement Analysis|Python,1.0,0.5,61,82,4,100,0.36,75.6,1,13,0
+cand_042,Nikhil H.,Anna University,Software Developer,DSA|REST APIs|Spring Boot|SQL|Java,,0.833,0.0,55,70,2,78,0.6,60.7,0,11,1
+cand_043,Nikhil M.,NIT Calicut,Data Analyst,Excel|Python|Statistics|Power BI|Data Visualization,Statistics|Excel|Data Visualization|Power BI,0.833,0.667,43,57,4,93,0.67,70.3,1,14,1
+cand_044,Rohan H.,Osmania University,Digital Marketer,Social Media|Content Writing,Social Media,0.333,0.167,57,84,5,100,0.6,58.2,0,17,4
+cand_045,Tanvi V.,BITS Pilani,UI/UX Designer,JavaScript|Git|Prototyping|Figma|User Research,Prototyping,0.833,0.167,45,89,5,100,0.77,69.3,1,11,1
+cand_046,Divya G.,PSG Tech,Cybersecurity Analyst,Networking|Linux|Cybersecurity Basics|Git,Linux|Git,0.667,0.333,38,87,5,94,0.46,67.3,1,15,2
+cand_047,Fatima T.,PSG Tech,Business Analyst,Excel|Power BI,Power BI,0.333,0.167,68,70,3,71,0.97,56.8,0,12,4
+cand_048,Siddharth N.,BITS Pilani,Software Developer,Git|Java,,0.333,0.0,47,93,5,99,0.31,50.8,0,18,4
+cand_049,Rohan K.,Anna University,Data Analyst,Excel|Statistics|Data Visualization|Power BI|Python|SQL,Power BI|Data Visualization|Excel|Python,1.0,0.667,85,48,2,74,0.41,74.1,1,9,0
+cand_050,Karthik R.,COEP Pune,Digital Marketer,Analytics|Excel,Excel,0.333,0.167,40,56,3,88,0.46,50.8,0,14,4
+cand_051,Aisha D.,SRM Institute,UI/UX Designer,Git|HTML/CSS|User Research|Figma|JavaScript|Prototyping,HTML/CSS|Git,1.0,0.333,41,52,3,85,0.81,71.0,1,9,0
+cand_052,Ananya G.,SRM Institute,Cybersecurity Analyst,Cybersecurity Basics|Cryptography|Python|Linux|Networking,Cybersecurity Basics|Linux|Python|Cryptography,0.833,0.667,76,58,1,44,0.42,63.9,0,15,1
+cand_053,Imran H.,Christ University,Business Analyst,Excel|SQL|Requirement Analysis|Data Visualization|Power BI|Python,Power BI,1.0,0.167,65,82,4,80,0.6,73.0,1,8,0
+cand_054,Aisha T.,NIT Calicut,Software Developer,Spring Boot|DSA|Java|SQL|Git,Java|Git,0.833,0.333,45,91,4,100,0.64,75.5,1,12,1
+cand_055,Ananya G.,BITS Pilani,Data Analyst,Statistics|Python|Data Visualization,Python|Statistics,0.5,0.333,51,59,5,94,0.95,62.5,0,11,3
+cand_056,Nikhil D.,SRM Institute,Digital Marketer,Excel|Content Writing|Social Media,Excel|Content Writing,0.5,0.333,43,56,1,56,0.96,51.8,0,15,3
+cand_057,Sneha V.,SRM Institute,UI/UX Designer,Git|JavaScript|User Research|HTML/CSS|Prototyping|Figma,Prototyping|JavaScript|HTML/CSS,1.0,0.5,50,80,5,100,0.91,83.3,1,9,0
+cand_058,Neha D.,PES University,Cybersecurity Analyst,Cybersecurity Basics|Git,Cybersecurity Basics,0.333,0.167,66,76,4,89,0.5,57.6,0,14,4
+cand_059,Aisha S.,Jadavpur University,Business Analyst,Requirement Analysis|SQL|Python|Excel|Power BI|Data Visualization,Excel|Data Visualization|SQL|Power BI|Requirement Analysis,1.0,0.833,46,74,5,100,0.9,86.7,1,9,0
+cand_060,Meera H.,COEP Pune,Software Developer,DSA|SQL|Java,SQL,0.5,0.167,59,81,4,98,0.31,57.9,0,16,3

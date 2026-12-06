@@ -1,0 +1,325 @@
+question,keywords,answer,score,quality_label
+What is a REST API?,http|get|post|stateless|resource|json,A REST API uses HTTP methods like GET and POST to manage stateless JSON resources. That is how it works.,91,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads. I have used this in my projects.",100,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, It is a web interface that uses HTTP requests to send and receive JSON data. That is how it works.",72,good
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, REST is used for connecting frontend and backend.",42,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,"Basically, I am not sure about REST API.",9,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion. That is how it works.",98,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier.",90,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Array has fixed size and index, linked list uses pointers.",64,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, Both store lists of data in programming. I have used this in my projects.",33,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, I forgot the difference. That is how it works.",10,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship. That is how it works.",100,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique and not null in a table; foreign key links tables via reference. That is how it works.",82,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique ID in a table and foreign key connects two tables. I have used this in my projects.",66,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Keys are used in SQL databases.",37,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Well, Don't know. I have used this in my projects.",14,weak
+Tell me about yourself.,education|skills|project|goal|interested,"Well, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer.",91,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles.",83,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, I am a student learning coding and looking for a job.",53,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,"Basically, My name is Rahul. That is how it works.",18,weak
+Why do you want this role?,learn|company|skills|contribute|growth,I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth.,88,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,This company matches my skills and offers great growth and learning opportunities. I have used this in my projects.,78,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"Well, I need an internship to learn. I have used this in my projects.",47,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,Because I need a job.,18,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Basically, Use two pointers at start and end index of length minus one, loop inward and swap characters.",92,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Loop from the last index of string length down to zero and build the reversed string. That is how it works.",88,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Well, Use a for loop from end to start.",58,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"To explain clearly, Use reverse method. That is how it works.",20,weak
+What is a REST API?,http|get|post|stateless|resource|json,"Basically, A REST API uses HTTP methods like GET and POST to manage stateless JSON resources.",89,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads.",94,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"Well, It is a web interface that uses HTTP requests to send and receive JSON data.",71,good
+What is a REST API?,http|get|post|stateless|resource|json,"Basically, REST is used for connecting frontend and backend.",43,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,I am not sure about REST API.,15,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion.",99,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier.",90,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Array has fixed size and index, linked list uses pointers. That is how it works.",68,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, Both store lists of data in programming. That is how it works.",36,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, I forgot the difference.",14,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship. I have used this in my projects.",94,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Well, Primary key is unique and not null in a table; foreign key links tables via reference. I have used this in my projects.",86,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique ID in a table and foreign key connects two tables. That is how it works.",69,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"To explain clearly, Keys are used in SQL databases. I have used this in my projects.",30,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, Don't know. I have used this in my projects.",9,weak
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer. I have used this in my projects.",97,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"Well, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles. I have used this in my projects.",85,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, I am a student learning coding and looking for a job.",50,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,My name is Rahul.,20,weak
+Why do you want this role?,learn|company|skills|contribute|growth,"In my experience, I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth.",94,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"To explain clearly, This company matches my skills and offers great growth and learning opportunities. That is how it works.",76,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"In my experience, I need an internship to learn. That is how it works.",48,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,"Basically, Because I need a job. That is how it works.",20,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Use two pointers at start and end index of length minus one, loop inward and swap characters.",93,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"To explain clearly, Loop from the last index of string length down to zero and build the reversed string. I have used this in my projects.",88,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Use a for loop from end to start. That is how it works.",64,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Use reverse method. That is how it works.",24,weak
+What is a REST API?,http|get|post|stateless|resource|json,A REST API uses HTTP methods like GET and POST to manage stateless JSON resources.,88,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"Well, REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads.",97,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, It is a web interface that uses HTTP requests to send and receive JSON data. That is how it works.",73,good
+What is a REST API?,http|get|post|stateless|resource|json,REST is used for connecting frontend and backend.,42,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,"In my experience, I am not sure about REST API. That is how it works.",14,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion.",99,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier. That is how it works.",92,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, Array has fixed size and index, linked list uses pointers.",62,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, Both store lists of data in programming. That is how it works.",32,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,I forgot the difference.,11,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship.",97,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,Primary key is unique and not null in a table; foreign key links tables via reference.,83,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique ID in a table and foreign key connects two tables.",66,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,Keys are used in SQL databases.,36,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Don't know.",14,weak
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer. That is how it works.",96,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles. I have used this in my projects.",82,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"Basically, I am a student learning coding and looking for a job.",49,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,My name is Rahul. I have used this in my projects.,18,weak
+Why do you want this role?,learn|company|skills|contribute|growth,I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth. That is how it works.,91,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"Well, This company matches my skills and offers great growth and learning opportunities.",77,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"In my experience, I need an internship to learn. I have used this in my projects.",48,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,"To explain clearly, Because I need a job.",16,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Well, Use two pointers at start and end index of length minus one, loop inward and swap characters. I have used this in my projects.",98,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"To explain clearly, Loop from the last index of string length down to zero and build the reversed string. That is how it works.",87,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"To explain clearly, Use a for loop from end to start. I have used this in my projects.",63,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Well, Use reverse method. I have used this in my projects.",22,weak
+What is a REST API?,http|get|post|stateless|resource|json,"In my experience, A REST API uses HTTP methods like GET and POST to manage stateless JSON resources.",90,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"Well, REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads. I have used this in my projects.",97,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, It is a web interface that uses HTTP requests to send and receive JSON data. I have used this in my projects.",66,good
+What is a REST API?,http|get|post|stateless|resource|json,"In my experience, REST is used for connecting frontend and backend. I have used this in my projects.",46,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, I am not sure about REST API. That is how it works.",14,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion.",93,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier. That is how it works.",84,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Array has fixed size and index, linked list uses pointers.",62,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, Both store lists of data in programming. That is how it works.",35,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,I forgot the difference.,8,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship.",95,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique and not null in a table; foreign key links tables via reference. That is how it works.",86,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"To explain clearly, Primary key is unique ID in a table and foreign key connects two tables.",66,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, Keys are used in SQL databases.",38,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, Don't know.",10,weak
+Tell me about yourself.,education|skills|project|goal|interested,"Well, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer.",93,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"Well, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles.",86,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, I am a student learning coding and looking for a job.",55,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, My name is Rahul. I have used this in my projects.",18,weak
+Why do you want this role?,learn|company|skills|contribute|growth,"In my experience, I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth. That is how it works.",88,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"Basically, This company matches my skills and offers great growth and learning opportunities.",84,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"To explain clearly, I need an internship to learn.",49,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,"To explain clearly, Because I need a job.",14,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Use two pointers at start and end index of length minus one, loop inward and swap characters.",92,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,Loop from the last index of string length down to zero and build the reversed string.,84,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Use a for loop from end to start.",59,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,Use reverse method. That is how it works.,24,weak
+What is a REST API?,http|get|post|stateless|resource|json,"Basically, A REST API uses HTTP methods like GET and POST to manage stateless JSON resources.",90,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads. That is how it works.",96,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"Well, It is a web interface that uses HTTP requests to send and receive JSON data. I have used this in my projects.",69,good
+What is a REST API?,http|get|post|stateless|resource|json,"In my experience, REST is used for connecting frontend and backend.",46,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,"Basically, I am not sure about REST API. That is how it works.",13,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion.",97,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier. That is how it works.",84,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Array has fixed size and index, linked list uses pointers. I have used this in my projects.",67,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, Both store lists of data in programming. I have used this in my projects.",35,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,I forgot the difference. I have used this in my projects.,13,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship.",100,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, Primary key is unique and not null in a table; foreign key links tables via reference.",90,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique ID in a table and foreign key connects two tables. That is how it works.",68,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"To explain clearly, Keys are used in SQL databases.",33,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Well, Don't know. I have used this in my projects.",14,weak
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer.",94,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles. That is how it works.",82,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, I am a student learning coding and looking for a job. I have used this in my projects.",48,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, My name is Rahul. I have used this in my projects.",17,weak
+Why do you want this role?,learn|company|skills|contribute|growth,"Basically, I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth. I have used this in my projects.",89,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"To explain clearly, This company matches my skills and offers great growth and learning opportunities.",84,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"Well, I need an internship to learn. I have used this in my projects.",46,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,Because I need a job.,15,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"To explain clearly, Use two pointers at start and end index of length minus one, loop inward and swap characters. I have used this in my projects.",93,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Loop from the last index of string length down to zero and build the reversed string.",82,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"To explain clearly, Use a for loop from end to start.",59,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Basically, Use reverse method. I have used this in my projects.",23,weak
+What is a REST API?,http|get|post|stateless|resource|json,"Well, A REST API uses HTTP methods like GET and POST to manage stateless JSON resources.",96,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads.",93,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"Well, It is a web interface that uses HTTP requests to send and receive JSON data. That is how it works.",73,good
+What is a REST API?,http|get|post|stateless|resource|json,REST is used for connecting frontend and backend.,44,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,"Basically, I am not sure about REST API. I have used this in my projects.",16,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion. I have used this in my projects.",96,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier. That is how it works.",88,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Array has fixed size and index, linked list uses pointers.",69,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Both store lists of data in programming.",32,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, I forgot the difference.",6,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Well, A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship. That is how it works.",96,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Well, Primary key is unique and not null in a table; foreign key links tables via reference. I have used this in my projects.",89,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,Primary key is unique ID in a table and foreign key connects two tables. I have used this in my projects.,66,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Well, Keys are used in SQL databases. That is how it works.",37,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, Don't know. I have used this in my projects.",9,weak
+Tell me about yourself.,education|skills|project|goal|interested,"Basically, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer.",94,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"Well, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles. I have used this in my projects.",85,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"Well, I am a student learning coding and looking for a job.",53,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, My name is Rahul. That is how it works.",16,weak
+Why do you want this role?,learn|company|skills|contribute|growth,I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth. I have used this in my projects.,94,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"Well, This company matches my skills and offers great growth and learning opportunities.",82,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"In my experience, I need an internship to learn. I have used this in my projects.",44,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,"Basically, Because I need a job. That is how it works.",17,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"To explain clearly, Use two pointers at start and end index of length minus one, loop inward and swap characters. That is how it works.",94,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Well, Loop from the last index of string length down to zero and build the reversed string. That is how it works.",85,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Basically, Use a for loop from end to start.",60,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Well, Use reverse method. I have used this in my projects.",21,weak
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, A REST API uses HTTP methods like GET and POST to manage stateless JSON resources.",91,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"Well, REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads. That is how it works.",95,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, It is a web interface that uses HTTP requests to send and receive JSON data. That is how it works.",73,good
+What is a REST API?,http|get|post|stateless|resource|json,"Basically, REST is used for connecting frontend and backend. That is how it works.",43,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,"Well, I am not sure about REST API. I have used this in my projects.",13,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion.",93,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier. That is how it works.",86,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Array has fixed size and index, linked list uses pointers.",62,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, Both store lists of data in programming. I have used this in my projects.",34,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, I forgot the difference. That is how it works.",10,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"To explain clearly, A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship. I have used this in my projects.",98,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"To explain clearly, Primary key is unique and not null in a table; foreign key links tables via reference. That is how it works.",87,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique ID in a table and foreign key connects two tables.",64,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Keys are used in SQL databases. I have used this in my projects.",38,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,Don't know.,13,weak
+Tell me about yourself.,education|skills|project|goal|interested,"Basically, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer. I have used this in my projects.",90,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles. That is how it works.",84,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, I am a student learning coding and looking for a job. That is how it works.",49,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, My name is Rahul. I have used this in my projects.",22,weak
+Why do you want this role?,learn|company|skills|contribute|growth,"Well, I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth. I have used this in my projects.",96,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"In my experience, This company matches my skills and offers great growth and learning opportunities. I have used this in my projects.",77,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"To explain clearly, I need an internship to learn. That is how it works.",44,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,"Well, Because I need a job.",16,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"To explain clearly, Use two pointers at start and end index of length minus one, loop inward and swap characters.",94,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Loop from the last index of string length down to zero and build the reversed string. That is how it works.",86,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,Use a for loop from end to start. That is how it works.,60,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,Use reverse method. That is how it works.,20,weak
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, A REST API uses HTTP methods like GET and POST to manage stateless JSON resources. That is how it works.",91,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads. That is how it works.",98,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, It is a web interface that uses HTTP requests to send and receive JSON data.",71,good
+What is a REST API?,http|get|post|stateless|resource|json,"Well, REST is used for connecting frontend and backend.",43,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,I am not sure about REST API. I have used this in my projects.,12,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion.",99,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier.",91,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, Array has fixed size and index, linked list uses pointers.",63,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, Both store lists of data in programming. I have used this in my projects.",31,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, I forgot the difference. That is how it works.",11,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship. That is how it works.",96,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, Primary key is unique and not null in a table; foreign key links tables via reference. I have used this in my projects.",84,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, Primary key is unique ID in a table and foreign key connects two tables.",72,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,Keys are used in SQL databases.,34,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, Don't know.",13,weak
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer.",94,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles.",83,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, I am a student learning coding and looking for a job. I have used this in my projects.",56,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,"Well, My name is Rahul.",24,weak
+Why do you want this role?,learn|company|skills|contribute|growth,"Basically, I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth. That is how it works.",89,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"Basically, This company matches my skills and offers great growth and learning opportunities. That is how it works.",83,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,I need an internship to learn. That is how it works.,45,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,Because I need a job. I have used this in my projects.,14,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Use two pointers at start and end index of length minus one, loop inward and swap characters.",97,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"To explain clearly, Loop from the last index of string length down to zero and build the reversed string.",83,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,Use a for loop from end to start. I have used this in my projects.,60,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"To explain clearly, Use reverse method. That is how it works.",24,weak
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, A REST API uses HTTP methods like GET and POST to manage stateless JSON resources. I have used this in my projects.",91,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads. That is how it works.",97,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, It is a web interface that uses HTTP requests to send and receive JSON data.",70,good
+What is a REST API?,http|get|post|stateless|resource|json,"Well, REST is used for connecting frontend and backend.",38,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, I am not sure about REST API. I have used this in my projects.",12,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion.",92,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier.",87,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, Array has fixed size and index, linked list uses pointers.",69,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,Both store lists of data in programming. That is how it works.,32,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, I forgot the difference. I have used this in my projects.",7,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship. I have used this in my projects.",93,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique and not null in a table; foreign key links tables via reference. I have used this in my projects.",82,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique ID in a table and foreign key connects two tables. That is how it works.",66,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,Keys are used in SQL databases.,32,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"To explain clearly, Don't know. That is how it works.",11,weak
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer. That is how it works.",96,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"Well, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles. That is how it works.",84,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, I am a student learning coding and looking for a job. That is how it works.",48,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, My name is Rahul. That is how it works.",22,weak
+Why do you want this role?,learn|company|skills|contribute|growth,I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth. That is how it works.,88,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,This company matches my skills and offers great growth and learning opportunities. I have used this in my projects.,84,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,I need an internship to learn. I have used this in my projects.,49,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,"To explain clearly, Because I need a job.",19,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Basically, Use two pointers at start and end index of length minus one, loop inward and swap characters. That is how it works.",93,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Loop from the last index of string length down to zero and build the reversed string.",82,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Well, Use a for loop from end to start.",62,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,Use reverse method. That is how it works.,22,weak
+What is a REST API?,http|get|post|stateless|resource|json,"Well, A REST API uses HTTP methods like GET and POST to manage stateless JSON resources.",93,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads.",94,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"Well, It is a web interface that uses HTTP requests to send and receive JSON data. I have used this in my projects.",72,good
+What is a REST API?,http|get|post|stateless|resource|json,REST is used for connecting frontend and backend.,44,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, I am not sure about REST API. That is how it works.",15,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion. That is how it works.",94,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier. I have used this in my projects.",90,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Array has fixed size and index, linked list uses pointers.",69,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, Both store lists of data in programming. I have used this in my projects.",36,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, I forgot the difference. That is how it works.",14,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship.",95,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique and not null in a table; foreign key links tables via reference. That is how it works.",83,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"To explain clearly, Primary key is unique ID in a table and foreign key connects two tables. That is how it works.",69,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Well, Keys are used in SQL databases. That is how it works.",35,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Don't know. I have used this in my projects.",10,weak
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer. That is how it works.",89,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles. That is how it works.",87,excellent
+Tell me about yourself.,education|skills|project|goal|interested,I am a student learning coding and looking for a job.,52,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, My name is Rahul.",19,weak
+Why do you want this role?,learn|company|skills|contribute|growth,I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth.,89,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"Basically, This company matches my skills and offers great growth and learning opportunities.",80,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,I need an internship to learn. I have used this in my projects.,46,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,"To explain clearly, Because I need a job. That is how it works.",22,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Use two pointers at start and end index of length minus one, loop inward and swap characters.",99,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,Loop from the last index of string length down to zero and build the reversed string.,87,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Use a for loop from end to start. I have used this in my projects.",64,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"In my experience, Use reverse method. That is how it works.",18,weak
+What is a REST API?,http|get|post|stateless|resource|json,A REST API uses HTTP methods like GET and POST to manage stateless JSON resources. I have used this in my projects.,90,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads. I have used this in my projects.",100,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"Well, It is a web interface that uses HTTP requests to send and receive JSON data.",66,good
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, REST is used for connecting frontend and backend.",44,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,I am not sure about REST API. That is how it works.,16,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Well, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion. I have used this in my projects.",92,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier.,91,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"In my experience, Array has fixed size and index, linked list uses pointers.",69,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, Both store lists of data in programming.",31,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, I forgot the difference. That is how it works.",14,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship.",95,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,Primary key is unique and not null in a table; foreign key links tables via reference.,82,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,Primary key is unique ID in a table and foreign key connects two tables.,65,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Basically, Keys are used in SQL databases. That is how it works.",37,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Don't know.",10,weak
+Tell me about yourself.,education|skills|project|goal|interested,"In my experience, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer. That is how it works.",96,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles. That is how it works.",83,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"To explain clearly, I am a student learning coding and looking for a job.",50,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,"Basically, My name is Rahul. I have used this in my projects.",24,weak
+Why do you want this role?,learn|company|skills|contribute|growth,"Well, I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth. I have used this in my projects.",89,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,This company matches my skills and offers great growth and learning opportunities. That is how it works.,78,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,I need an internship to learn.,48,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,"Well, Because I need a job. I have used this in my projects.",15,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Use two pointers at start and end index of length minus one, loop inward and swap characters. That is how it works.",96,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Basically, Loop from the last index of string length down to zero and build the reversed string. I have used this in my projects.",87,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,Use a for loop from end to start.,59,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Well, Use reverse method.",19,weak
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, A REST API uses HTTP methods like GET and POST to manage stateless JSON resources.",88,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"Well, REST APIs communicate over HTTP using GET, POST, PUT, DELETE with stateless JSON payloads.",98,excellent
+What is a REST API?,http|get|post|stateless|resource|json,"Basically, It is a web interface that uses HTTP requests to send and receive JSON data. I have used this in my projects.",70,good
+What is a REST API?,http|get|post|stateless|resource|json,"To explain clearly, REST is used for connecting frontend and backend.",40,needs_depth
+What is a REST API?,http|get|post|stateless|resource|json,"In my experience, I am not sure about REST API.",12,weak
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Basically, An array stores elements in contiguous memory with O(1) index access, while a linked list uses pointers for fast insertion.",92,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, Arrays use contiguous memory and fast indexing; linked lists use node pointers so insertion is easier.",86,excellent
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"Array has fixed size and index, linked list uses pointers. I have used this in my projects.",62,good
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,Both store lists of data in programming.,39,needs_depth
+Explain the difference between an array and a linked list.,memory|index|insertion|contiguous|pointer,"To explain clearly, I forgot the difference. I have used this in my projects.",11,weak
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, A primary key uniquely identifies each row in a table and cannot be null, while a foreign key references a primary key to build a relationship.",98,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique and not null in a table; foreign key links tables via reference.",85,excellent
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"In my experience, Primary key is unique ID in a table and foreign key connects two tables.",69,good
+Explain primary key and foreign key.,unique|table|reference|relationship|null,"Well, Keys are used in SQL databases.",30,needs_depth
+Explain primary key and foreign key.,unique|table|reference|relationship|null,Don't know. That is how it works.,7,weak
+Tell me about yourself.,education|skills|project|goal|interested,"Well, I am a computer science graduate with skills in Java, SQL, and Python. I built a library project and my goal is to contribute as a software developer. I have used this in my projects.",89,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"Basically, My education is in engineering, I have built three projects using Python and SQL, and I am interested in backend roles. That is how it works.",89,excellent
+Tell me about yourself.,education|skills|project|goal|interested,"Basically, I am a student learning coding and looking for a job. I have used this in my projects.",56,needs_depth
+Tell me about yourself.,education|skills|project|goal|interested,"Well, My name is Rahul. I have used this in my projects.",19,weak
+Why do you want this role?,learn|company|skills|contribute|growth,"Basically, I want to contribute my Python and SQL skills to your company while achieving strong learning and career growth. That is how it works.",90,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"Well, This company matches my skills and offers great growth and learning opportunities. I have used this in my projects.",82,excellent
+Why do you want this role?,learn|company|skills|contribute|growth,"Well, I need an internship to learn.",45,needs_depth
+Why do you want this role?,learn|company|skills|contribute|growth,Because I need a job.,17,weak
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Basically, Use two pointers at start and end index of length minus one, loop inward and swap characters. I have used this in my projects.",94,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Basically, Loop from the last index of string length down to zero and build the reversed string. I have used this in my projects.",82,excellent
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,Use a for loop from end to start. I have used this in my projects.,62,good
+Describe the logic to reverse a string without a built-in reverse function.,loop|index|swap|pointer|length,"Well, Use reverse method.",20,weak

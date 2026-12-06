@@ -1,0 +1,1996 @@
+All 8 custom AI models loaded successfully.
+INFO:     127.0.0.1:7364 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7364 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:12568 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12568 - "GET /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12568 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9088 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9088 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9088 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4593 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13242 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13242 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:5321 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5321 - "GET /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5321 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5321 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8258 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7645 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7645 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7645 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7645 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7645 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4229 - "GET /api/analytics/student?role=Data%20Analyst HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11076 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11076 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11076 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12121 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10036 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9477 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9311 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12876 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12876 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8147 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8147 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2768 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:3606 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3606 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7291 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14794 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10597 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10419 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5316 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5316 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5316 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8682 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8682 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4456 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13294 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12994 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13375 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12796 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12600 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12800 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6885 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6885 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6885 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6885 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1773 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1773 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1773 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1773 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1773 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1773 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6371 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6078 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10523 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7155 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10290 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5676 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5676 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5676 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5676 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5676 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5676 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5212 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8459 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6865 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2950 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2212 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8058 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13983 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13983 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13983 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13983 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9722 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12176 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9230 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9230 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9230 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9230 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9230 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9230 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9230 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11630 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10566 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13352 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6355 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14648 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14648 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14648 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14648 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14648 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14648 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14648 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14648 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6123 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4787 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4787 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4787 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4787 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10403 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9205 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9205 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9205 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9205 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9205 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6948 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1646 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11187 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14261 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14382 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9388 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7192 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5282 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9609 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14769 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14769 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13703 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6429 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:3725 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14925 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4864 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7743 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4833 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13088 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10036 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10036 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11808 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4771 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14553 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4253 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2425 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1984 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4207 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10432 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:3110 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7024 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14529 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:3066 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8521 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4428 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10896 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8557 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14256 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5910 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5637 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5637 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14708 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8800 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9383 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7812 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6793 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6793 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6793 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6793 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6793 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6793 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6793 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6793 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6793 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13664 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10261 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10261 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10261 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10261 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10261 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10261 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10261 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6263 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13943 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1647 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11605 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11605 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11605 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:3974 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3974 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12878 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10006 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8862 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11001 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11340 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1238 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8975 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8975 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8975 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7006 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1141 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10356 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8232 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11526 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14159 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1984 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1984 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10194 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:3581 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1406 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1406 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1406 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1406 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7592 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7592 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7592 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7592 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8134 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13200 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13600 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7052 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2990 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10653 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12955 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6211 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12073 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14419 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14419 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14419 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6405 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6405 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6405 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4599 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4599 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4599 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4599 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4599 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7768 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7768 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14883 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5173 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6512 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5539 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8343 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5774 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5774 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5774 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5774 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5346 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14877 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14877 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14877 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14877 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12553 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9352 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8833 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10495 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10695 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10695 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6607 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4599 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7851 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4075 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11295 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1928 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2553 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14243 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:3018 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13798 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13809 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4335 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5042 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4714 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14570 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13912 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12202 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13403 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6645 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11370 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13021 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2683 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1832 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9805 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11773 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14629 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14629 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2250 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2250 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2250 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2250 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2250 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2250 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2250 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2250 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2250 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5525 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5525 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2810 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2810 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6600 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14822 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7591 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7591 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5382 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5382 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5382 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5382 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5382 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5382 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5382 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5382 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5382 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5382 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10905 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11136 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10613 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8602 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5300 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5300 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:3310 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3310 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11649 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11649 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11649 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7698 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13998 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14559 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7661 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7661 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7661 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12884 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11603 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11603 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11603 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11603 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11603 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11603 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13758 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10535 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10535 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6072 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8033 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13483 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4196 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2238 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11596 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:3809 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3809 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3809 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3809 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3809 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3809 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3809 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3809 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8835 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5948 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5948 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5948 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7113 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7113 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7113 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6562 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:13811 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:8825 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12172 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12172 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:1809 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:3202 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9537 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:7394 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:6934 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10650 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2031 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:4333 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5827 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5827 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:2642 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:14813 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10913 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:5941 - "POST /api/vision/gaze HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:9179 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9179 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9179 - "POST /api/vision/gaze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11585 - "GET /api/analytics/student?role=Cybersecurity%20Analyst HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3693 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11711 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11711 - "GET /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4874 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:11711 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2422 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2422 - "POST /api/auth/logout HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12333 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12333 - "GET /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12333 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12333 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2973 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5670 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5670 - "GET /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5670 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9148 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8216 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11317 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11317 - "GET /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11317 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9626 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3024 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3024 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3024 - "GET /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3024 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9034 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4427 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4427 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9034 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9034 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4427 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4427 - "PUT /api/profile/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9034 - "PUT /api/profile/me HTTP/1.1" 200 OK
